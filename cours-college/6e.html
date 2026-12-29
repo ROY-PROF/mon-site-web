@@ -8,867 +8,449 @@
     <link rel="stylesheet" href="../styles/style.css">
 </head>
 
-
 <body>
 <header>
-<h1>Maths en Majuscules</h1>
-<nav>
-    <ul>
+    <h1>Maths en Majuscules</h1>
+    <nav>
+        <ul>
+            <li><a href="../index.html">Accueil</a></li>
 
-        <li><a href="../index.html">Accueil</a></li>
+            <li class="dropdown">
+                <a href="../cours-college/index.html">Collège</a>
+                <ul class="dropdown-menu">
+                    <li><a href="../cours-college/6e.html">6e</a></li>
+                    <li><a href="../cours-college/5e.html">5e</a></li>
+                    <li><a href="../cours-college/3e.html">3e</a></li>
+                </ul>
+            </li>
 
-        <li class="dropdown">
-            <a href="../cours-college/index.html">Collège</a>
-            <ul class="dropdown-menu">
-                <li><a href="../cours-college/6e.html">6e</a></li>
-		<li><a href="../cours-college/5e.html">5e</a></li>
-		<li><a href="../cours-college/3e.html">3e</a></li>
-            </ul>
-        </li>
+            <li class="dropdown">
+                <a href="../cours-lycee/index.html">Lycée</a>
+                <ul class="dropdown-menu">
+                    <li><a href="../cours-lycee/2nd.html">2nde</a></li>
+                    <li><a href="../cours-lycee/1ere.html">1ère</a></li>
+                    <li><a href="../cours-lycee/Tle.html">Terminale</a></li>
+                </ul>
+            </li>
 
-        <li class="dropdown">
-            <a href="../cours-lycee/index.html">Lycée</a>
-            <ul class="dropdown-menu">
-                <li><a href="../cours-lycee/2nd.html">2nde</a></li>
-                <li><a href="../cours-lycee/1ere.html">1ère</a></li>
-                <li><a href="../cours-lycee/Tle.html">Terminale</a></li>
-            </ul>
-        </li>
-<li class="dropdown">
-	<a href="../agregation/index.html">Agrégation</a>
+            <li class="dropdown">
+                <a href="../agregation/index.html">Agrégation</a>
+                <ul class="dropdown-menu">
+                    <li><a href="../agregation/algebre1.html">Leçons d'algèbre 101-133</a></li>
+                    <li><a href="../pdf/agregation/agreg_tableau_301_329.pdf">Planches d'exercices 301-329</a></li>
+                    <li><a href="../agregation/analyse2.html">Leçons d'analyse 201-233</a></li>
+                    <li><a href="../pdf/agregation/agreg_tableau_401_434.pdf">Planches d'exercices 401-434</a></li>
+                </ul>
+            </li>
 
-<ul class="dropdown-menu">
-                <li><a href="../agregation/algebre1.html">Leçons d'algèbre 101-133</a></li>
-                <li><a href="../pdf/agregation/agreg_tableau_301_329.pdf">Planches d'exercices 301-329</a></li>
-                <li><a href="../agregation/analyse2.html">Leçons d'analyse 201-233</a></li>
-                <li><a href="../pdf/agregation/agreg_tableau_401_434.pdf">Planches d'exercices 401-434</a></li>
-
-            </ul>
-
-        <li><a href="../a-propos/index.html">À propos</a></li>
-
-        <li><a href="../contact/index.html">Contact</a></li>
-
-    </ul>
-</nav>
-
+            <li><a href="../a-propos/index.html">À propos</a></li>
+            <li><a href="../contact/index.html">Contact</a></li>
+        </ul>
+    </nav>
 </header>
 
 <main>
+    <section class="intro">
+        <h2>Mathématiques - Classe de 6ème</h2>
+        <p>
+            Cliquez sur le lien ci-contre pour accéder à la progression de Mathématiques - niveau 6ème :
+            <a href="6e_progression.pdf">Progression</a>.
+        </p>
+    </section>
 
-<section class="intro">
+    <div class="page-6e">
+        <section class="menu-chapitres">
+            <div class="chapitre-card">
+                <div class="recherche-conseils">
+                    <h3>🎯 Mon DM personnalisé</h3>
+                    <p>
+                        Saisis le code indiqué sur ta fiche pour obtenir l'énoncé de ton DM personnalisé.
+                    </p>
 
-    <h2>Mathématiques - Classe de 6ème</h2>
+                    <form id="formulaire-conseils">
+                        <label for="code-eleve">Mon code personnel :</label>
+                        <input
+                            type="text"
+                            id="code-eleve"
+                            placeholder="Exemple : 6E-0001"
+                            autocomplete="off"
+                            required
+                        >
+                        <button type="submit">Obtenir mon DM</button>
+                    </form>
 
-    <p>
-        Cliquez sur le lien ci-contre pour accéder à la progression de Mathématiques - niveau 6ème : <a href="6e_progression.pdf">Progression</a>.
-    </p>
+                    <p id="message-conseils" role="status"></p>
+                    <div id="competences-conseils" aria-live="polite"></div>
 
-</section>
+                    <button id="telecharger-pdf" type="button" hidden>
+                        Télécharger en PDF
+                    </button>
+                </div>
+            </div>
 
+            <div class="chapitre-card">
+                <div class="liens-pdf">
+                    <a href="../pdf/college/6e/6e_automatismes_2026_2027.pdf">⚙️ Automatismes</a>
+                    <a href="../pdf/college/6e/6e_algorithme_2026_2027.pdf">💻 Livret informatique</a>
+                </div>
+            </div>
 
+            <details>
+                <summary>Chapitres 1 à 8</summary>
 
-<div class="page-6e">
+                <div class="chapitre-card">
+                    <h3>Chapitre 1 - Droites et segments</h3>
+                    <div class="liens-pdf">
+                        <a href="../pdf/college/6e/6e_1_act_intro_2026_2027.pdf">💡 Activité d'introduction</a>
+                        <a href="../pdf/college/6e/6e_1_droites_segments_2026_2027.pdf">🕮 Cours</a>
+                        <a href="../pdf/college/6e/6e_1_exos_2026_2027.pdf">🗎 Exercices</a>
+                        <a href="https://www.geogebra.org/m/jh8hwss7">📐 Illustrations géométriques</a>
+                        <a href="../pdf/college/6e/6e_1_dessin_mystère_bateau.pdf">🧠 Dessin mystère n°1</a>
+                        <a href="../pdf/college/6e/6e_1_dessin_mystère_spiderman.pdf">🧠 Dessin mystère n°2</a>
+                        <a href="../pdf/college/6e/6e_1_interrogation_2026_2027.pdf">📝 Interrogation</a>
+                    </div>
+                </div>
 
+                <div class="chapitre-card">
+                    <h3>Chapitre 2 - Les fractions</h3>
+                    <div class="liens-pdf">
+                        <a href="../pdf/college/6e/6e_2_act_intro_2026_2027.pdf">💡 Activité d'introduction</a>
+                        <a href="../pdf/college/6e/6e_2_fractions_2026_2027.pdf">🕮 Cours</a>
+                        <a href="../pdf/college/6e/6e_2_exos_2026_2027.pdf">🗎 Exercices</a>
+                        <a href="../videos/college/Démystifier_les_fractions.mp4" type="video/mp4">🎥 Vidéo explicative du cours</a>
+                        <a href="../pdf/college/6e/6e_2_jeu_domino_fractions.pdf">🎮 Jeu de dominos</a>
+                        <a href="../pdf/college/6e/6e_2_interrogation_2026_2027.pdf">📝 Interrogation</a>
+                    </div>
+                </div>
 
-<section class="menu-chapitres">
+                <div class="chapitre-card">
+                    <h3>Chapitre 3 - Mesurer une durée</h3>
+                    <div class="liens-pdf">
+                        <a href="../pdf/college/6e/6e_3_mesure_une_duree_2026_2027.pdf">🕮 Cours</a>
+                        <a href="../pdf/college/6e/6e_3_exos_2026_2027.pdf">🗎 Exercices</a>
+                        <a href="../pdf/college/6e/6e_3_interrogation_2026_2027.pdf">📝 Interrogation</a>
+                        <a href="../pdf/college/6e/6e_tache_complexe.pdf">🔗 Tâche complexe</a>
+                    </div>
+                </div>
 
-	
-    <div class="chapitre-card">
+                <div class="chapitre-card">
+                    <h3>Chapitre 4 - Cercle</h3>
+                    <div class="liens-pdf">
+                        <a href="../pdf/college/6e/6e_4_act_intro_2026_2027.pdf">💡 Activité d'introduction</a>
+                        <a href="../pdf/college/6e/6e_4_le_cercle_2026_2027.pdf">🕮 Cours</a>
+                        <a href="../pdf/college/6e/6e_4_ceintures_cercle_2026_2027.pdf">🥋 Ceintures</a>
+                        <a href="../pdf/college/6e/6e_4_exos_2026_2027.pdf">🗎 Exercices</a>
+                        <a href="../pdf/college/6e/6e_4_act_fin_de_sequence_cercle_2026_2027.pdf">🧠 Problème</a>
+                    </div>
+                </div>
 
-        <div class="recherche-conseils">
-            <h3>🎯 Mon DM personnalisé</h3>
+                <div class="chapitre-card">
+                    <h3>Chapitre 5 - Fractions égales</h3>
+                    <div class="liens-pdf">
+                        <a href="../pdf/college/6e/6e_5_act_intro_2026_2027.pdf">💡 Activité d'introduction</a>
+                        <a href="../pdf/college/6e/6e_5_fractions_egales_fractions_quantite_2026_2027.pdf">🕮 Cours</a>
+                        <a href="../pdf/college/6e/6e_5_exos_2026_2027.pdf">🗎 Exercices</a>
+                        <a href="../videos/college/Fractions_Égales.mp4" type="video/mp4">🎥 Vidéo explicative du cours</a>
+                        <a href="../pdf/college/6e/6e_5_memory_fractions_équivalentes.pdf">🎮 Mémory</a>
+                    </div>
+                </div>
 
-            <p>
-                Saisis le code indiqué sur ta fiche pour obtenir
-                l'énoncé de ton DM personnalisé.
-            </p>
+                <div class="chapitre-card">
+                    <h3>Chapitre 6 - Inégalité triangulaire</h3>
+                    <div class="liens-pdf">
+                        <a href="../pdf/college/6e/6e_6_act_intro_2026_2027.pdf">💡 Activité d'introduction</a>
+                        <a href="../pdf/college/6e/6e_6_inegalite_triangulaire_et_constructions_de_triangles.pdf">🕮 Cours</a>
+                        <a href="../pdf/college/6e/6e_6_exos_2026_2027.pdf">🗎 Exercices</a>
+                        <a href="../pdf/college/6e/6e_6_ceintures_triangles_2026_2027.pdf">🥋 Ceintures</a>
+                        <a href="https://www.youtube.com/watch?v=JPinXSVQGWE">🎥 Vidéo explicative du cours</a>
+                        <a href="../pdf/college/6e/6e_6_7_interrogation_2026_2027.pdf">📝 Interrogation</a>
+                    </div>
+                </div>
 
-            <form id="formulaire-conseils">
-                <label for="code-eleve">Mon code personnel :</label>
+                <div class="chapitre-card">
+                    <h3>Chapitre 7 - Les tableaux</h3>
+                    <div class="liens-pdf">
+                        <a href="../pdf/college/6e/6e_7_tableaux_2026_2027.pdf">🕮 Cours</a>
+                        <a href="../pdf/college/6e/6e_7_exos_2026_2027.pdf">🗎 Exercices</a>
+                        <a href="https://www.youtube.com/watch?v=2yOpmEcbS_Q">🎥 Vidéo 1 : tableau simple</a>
+                        <a href="https://www.youtube.com/watch?v=33fSc9-24-A&t=2s">🎥 Vidéo 2 : tableau double</a>
+                        <a href="../pdf/college/6e/6e_6_7_interrogation_2026_2027.pdf">📝 Interrogation</a>
+                    </div>
+                </div>
 
-                <input
-                    type="text"
-                    id="code-eleve"
-                    placeholder="Exemple : 6E-0001"
-                    autocomplete="off"
-                    required
-                >
+                <div class="chapitre-card">
+                    <h3>Chapitre 8 - Les nombres décimaux</h3>
+                    <div class="liens-pdf">
+                        <a href="../pdf/college/6e/6e_8_act_intro_2026_2027.pdf">💡 Activité d'introduction</a>
+                        <a href="../pdf/college/6e/6e_8_nombres_decimaux_2026_2027.pdf">🕮 Cours</a>
+                        <a href="../pdf/college/6e/6e_8_exos_2026_2027.pdf">🗎 Exercices</a>
+                        <a href="https://www.youtube.com/watch?v=i75HKdds3Gc&list=PLVUDmbpupCaoCaqvyj8RGx07Ak0HSjOHi&index=11">🎥 Vidéo 1</a>
+                        <a href="https://www.youtube.com/watch?v=uqBEfHwZTX8&list=PLVUDmbpupCaoCaqvyj8RGx07Ak0HSjOHi&index=12">🎥 Vidéo 2</a>
+                    </div>
+                </div>
+            </details>
 
-                <button type="submit">
-                    Obtenir mon DM
-                </button>
-            </form>
+            <details>
+                <summary>Chapitres 9 à 16</summary>
 
-            <p id="message-conseils" role="status"></p>
+                <div class="chapitre-card">
+                    <h3>Chapitre 9 - Notion d'angles</h3>
+                    <div class="liens-pdf">
+                        <a href="../pdf/college/6e/6e_9_notion_angles_2026_2027.pdf">🕮 Cours</a>
+                        <a href="../pdf/college/6e/6e_9_exos_2026_2027.pdf">🗎 Exercices</a>
+                        <a href="https://www.youtube.com/watch?v=2VLzp0DzsrM&list=PLVUDmbpupCaqHaIpFwd14iD6BMA-op0pZ&index=3">🎥 Vidéo</a>
+                    </div>
+                </div>
 
-            <button id="telecharger-pdf" type="button" hidden>
-                Télécharger en PDF
-            </button>
-        </div>
+                <div class="chapitre-card">
+                    <h3>Chapitre 10 - Médiatrices</h3>
+                    <div class="liens-pdf">
+                        <a href="../pdf/college/6e/6e_10_act_intro_2026_2027.pdf">💡 Activité d'introduction</a>
+                        <a href="../pdf/college/6e/6e_10_mediatrice_2026_2027.pdf">🕮 Cours</a>
+                        <a href="../pdf/college/6e/6e_10_exos_2026_2027.pdf">🗎 Exercices</a>
+                        <a href="../pdf/college/6e/6e_10_exo_maison_2026_2027.pdf">🗎 Exercice maison</a>
+                        <a href="https://www.youtube.com/watch?v=aKy4obIcRCI">🎥 Vidéo 1</a>
+                        <a href="https://www.youtube.com/watch?v=9CCbE3eMSqM">🎥 Vidéo 2</a>
+                    </div>
+                </div>
 
+                <div class="chapitre-card">
+                    <h3>Chapitre 11 - Repérage sur une demi-droite graduée</h3>
+                    <div class="liens-pdf">
+                        <a href="../pdf/college/6e/6e_11_act_intro_2026_2027.pdf">💡 Activité d'introduction</a>
+                        <a href="../pdf/college/6e/6e_11_reperage_droite_graduee_2026_2027.pdf">🕮 Cours</a>
+                        <a href="../pdf/college/6e/6e_11_exos_2026_2027.pdf">🗎 Exercices</a>
+                        <a href="https://www.youtube.com/watch?v=qabaDLOdk4I">🎥 Vidéo</a>
+                    </div>
+                </div>
 
+                <div class="chapitre-card">
+                    <h3>Chapitre 12 - Comparaison de fractions</h3>
+                    <div class="liens-pdf">
+                        <span>💡 Activité d'introduction (à venir)</span>
+                        <span>🕮 Cours (à venir)</span>
+                        <span>🗎 Exercices (à venir)</span>
+                    </div>
+                </div>
+
+                <div class="chapitre-card">
+                    <h3>Chapitre 13 - Mesurer et construire un angle</h3>
+                    <div class="liens-pdf">
+                        <span>💡 Activité d'introduction (à venir)</span>
+                        <span>🕮 Cours (à venir)</span>
+                        <span>🗎 Exercices (à venir)</span>
+                    </div>
+                </div>
+
+                <div class="chapitre-card">
+                    <h3>Chapitre 14 - Additionner et soustraire des nombres décimaux</h3>
+                    <div class="liens-pdf">
+                        <span>💡 Activité d'introduction (à venir)</span>
+                        <span>🕮 Cours (à venir)</span>
+                        <span>🗎 Exercices (à venir)</span>
+                    </div>
+                </div>
+
+                <div class="chapitre-card">
+                    <h3>Chapitre 15 - Proportionnalité</h3>
+                    <div class="liens-pdf">
+                        <span>💡 Activité d'introduction (à venir)</span>
+                        <span>🕮 Cours (à venir)</span>
+                        <span>🗎 Exercices (à venir)</span>
+                    </div>
+                </div>
+            </details>
+
+            <details>
+                <summary>Chapitres 17 à 24</summary>
+                <p>Contenu à venir.</p>
+            </details>
+
+            <details>
+                <summary>Chapitres 25 à 33</summary>
+                <p>Contenu à venir.</p>
+            </details>
+
+            <details>
+                <summary>DM</summary>
+                <div class="chapitre-card">
+                    <div class="liens-pdf">
+                        <a href="../pdf/college/6e/6e_DM1_2026_2027.pdf">DM n°1</a>
+                        <a href="../pdf/college/6e/6e_DM2_2026_2027.pdf">DM n°2</a>
+                        <a href="../pdf/college/6e/6e_DM3_2026_2027.pdf">DM n°3</a>
+                        <a href="../pdf/college/6e/6e_DM4_tetraaide_2026_2027.pdf">DM n°4</a>
+                        <a href="../pdf/college/6e/6e_DM5_2026_2027.pdf">DM n°5</a>
+                        <a href="../pdf/college/6e/6e_DM6_sapin_2025_2026.pdf">DM n°6</a>
+                        <a href="../pdf/college/6e/6e_DM7_2026_2027.pdf">DM n°7</a>
+                    </div>
+                </div>
+            </details>
+
+            <details>
+                <summary>DS</summary>
+                <div class="chapitre-card">
+                    <h3>DS n°1</h3>
+                    <div class="liens-pdf">
+                        <a href="../pdf/college/6e/DS1/6e_DS1_preparation_2026_2027.pdf">Préparation au DS</a>
+                        <a href="../pdf/college/6e/DS1/6e_DS1_fiche_preparation_correction_2026_2027.pdf">Correction de la préparation au DS</a>
+                        <a href="../pdf/college/6e/DS1/6e_DS1_2026_2027.pdf">Sujet du DS</a>
+                    </div>
+                </div>
+
+                <div class="chapitre-card">
+                    <h3>DS n°2</h3>
+                    <div class="liens-pdf">
+                        <a href="../pdf/college/6e/DS2/6e_DS2_preparation_2026_2027.pdf">Préparation au DS</a>
+                        <a href="../pdf/college/6e/DS2/6e_DS2_preparation_correction_2026_2027.pdf">Correction de la préparation au DS</a>
+                        <a href="../pdf/college/6e/DS2/6e_DS2_2026_2027.pdf">Sujet du DS</a>
+                    </div>
+                </div>
+            </details>
+        </section>
     </div>
-
-	<div class="chapitre-card">
-
-            <div class="liens-pdf">
-
-                <a href="../pdf/college/6e/6e_automatismes_2026_2027.pdf">
-                    ⚙️ Automatismes
-                </a>
-
-                <a href="../pdf/college/6e/6e_algorithme_2026_2027.pdf">
-                    💻 Livret informatique
-                </a>
-
-            </div>
-
-        </div>
-
-
-   	</details>
-
-    <details>
-
-        <summary>Chapitres 1 à 8</summary>
-
-
-        <div class="chapitre-card">
-
-            <h3>Chapitre 1 - Droites et segments</h3>
-
-            <div class="liens-pdf">
-
-		<a href="../pdf/college/6e/6e_1_act_intro_2026_2027.pdf">
-                    💡Activité d'introduction
-                </a>
-
-                <a href="../pdf/college/6e/6e_1_droites_segments_2026_2027.pdf">
-                    🕮 Cours
-                </a>
-
-                <a href="../pdf/college/6e/6e_1_exos_2026_2027.pdf"> 
-                    🗎 Exercices
-                </a>
-
-		<a href="https://www.geogebra.org/m/jh8hwss7"> 
-                    📐Illustrations géométriques
-                </a>
-
-		<a href="../pdf/college/6e/6e_1_dessin_mystère_bateau.pdf">
-                    🧠 Dessin mystère n°1
-                </a>
-
-		<a href="../pdf/college/6e/6e_1_dessin_mystère_spiderman.pdf">
-                    🧠 Dessin mystère n°2
-                </a>
-
-		<a href="../pdf/college/6e/6e_1_interrogation_2026_2027.pdf">
-                    📝 Interrogation
-                </a>		
-
-            </div>
-
-        </div>
-
-
-
-        <div class="chapitre-card">
-
-            <h3>Chapitre 2 - Les fractions</h3>
-
-            <div class="liens-pdf">
-
-		<a href="../pdf/college/6e/6e_2_act_intro_2026_2027.pdf">
-                    💡Activité d'introduction
-                </a>
-
-                <a href="../pdf/college/6e/6e_2_fractions_2026_2027.pdf">
-                    🕮 Cours
-                </a>
-
-                <a href="../pdf/college/6e/6e_2_exos_2026_2027.pdf">
-                    🗎 Exercices
-                </a>
-
-		<a href="../videos/college/Démystifier_les_fractions.mp4" type="video/mp4">
-                    🎥 Vidéo explicative du cours
-                </a>
-		
-		<a href="../pdf/college/6e/6e_2_jeu_domino_fractions.pdf">
-                    🎮 Jeu de dominos
-                </a>
-
-		<a href="../pdf/college/6e/6e_2_interrogation_2026_2027.pdf">
-                    📝 Interrogation
-                </a>
-
-            </div>
-
-        </div>
-
-	<div class="chapitre-card">
-
-            <h3>Chapitre 3 - Mesurer une durée</h3>
-
-            <div class="liens-pdf">
-
-                <a href="../pdf/college/6e/6e_3_mesure_une_duree_2026_2027.pdf">
-                    🕮 Cours
-                </a>
-
-                <a href="../pdf/college/6e/6e_3_exos_2026_2027.pdf">
-                    🗎 Exercices
-                </a>
-
-		<a href="../pdf/college/6e/6e_3_interrogation_2026_2027.pdf">
-                    📝 Interrogation
-                </a>
-
-		<a href="../pdf/college/6e/6e_tache_complexe.pdf">
-                    🔗 Tâche complexe
-                </a>
-
-            </div>
-
-        </div>
-
-	<div class="chapitre-card">
-
-            <h3>Chapitre 4 - Cercle</h3>
-
-            <div class="liens-pdf">
-
-		<a href="../pdf/college/6e/6e_4_act_intro_2026_2027.pdf">
-                    💡Activité d'introduction
-                </a>
-
-                <a href="../pdf/college/6e/6e_4_le_cercle_2026_2027.pdf">
-                    🕮 Cours
-                </a>
-
-                <a href="../pdf/college/6e/6e_4_ceintures_cercle_2026_2027.pdf">
-
-                    🥋 Ceintures
-		</a>
-
-		<a href="../pdf/college/6e/6e_4_exos_2026_2027.pdf">
-
-                    🗎 Exercices
-		</a>
-
-		<a href="../pdf/college/6e/6e_4_act_fin_de_sequence_cercle_2026_2027.pdf">
-                    🧠 Problème
-                </a>
-
-            </div>
-
-        </div>
-
-	<div class="chapitre-card">
-
-            <h3>Chapitre 5 - Fractions égales</h3>
-
-            <div class="liens-pdf">
-
-		<a href="../pdf/college/6e/6e_5_act_intro_2026_2027.pdf">
-                    💡Activité d'introduction
-                </a>
-
-                <a href="../pdf/college/6e/6e_5_fractions_egales_fractions_quantite_2026_2027.pdf">
-                    🕮 Cours
-                </a>
-		<a href="../pdf/college/6e/6e_5_exos_2026_2027.pdf">
-                    🗎 Exercices
-                </a>
-
-		<a href="../videos/college/Fractions_Égales.mp4" type="video/mp4">
-                    🎥 Vidéo explicative du cours
-                </a>
-
-		<a href="../pdf/college/6e/6e_5_memory_fractions_équivalentes.pdf">
-                    🎮 Mémory
-                </a>
-		
-            </div>
-
-        </div>
-
-	<div class="chapitre-card">
-
-            <h3>Chapitre 6 - Inégalité triangulaire</h3>
-
-            <div class="liens-pdf">
-
-		<a href="../pdf/college/6e/6e_6_act_intro_2026_2027.pdf">
-                    💡Activité d'introduction
-                </a>
-
-                <a href="../pdf/college/6e/6e_6_inegalite_triangulaire_et_constructions_de_triangles.pdf">
-                    🕮 Cours
-                </a>
-
-                <a href="../pdf/college/6e/6e_6_exos_2026_2027.pdf">
-                    🗎 Exercices
-                </a>
-
-		<a href="../pdf/college/6e/6e_6_ceintures_triangles_2026_2027.pdf">
-                   🥋 Ceintures
-                </a>
-
-		<a href="https://www.youtube.com/watch?v=JPinXSVQGWE">
-                    🎥 Vidéo explicative du cours
-                </a>
-
-		<a href="../pdf/college/6e/6e_6_7_interrogation_2026_2027.pdf">
-                    📝 Interrogation
-                </a>
-		
-
-            </div>
-
-        </div>
-
-	<div class="chapitre-card">
-
-            <h3>Chapitre 7 - Les tableaux.</h3>
-
-            <div class="liens-pdf">
-
-                <a href="../pdf/college/6e/6e_7_tableaux_2026_2027.pdf">
-                    🕮 Cours
-                </a>
-
-                <a href="../pdf/college/6e/6e_7_exos_2026_2027.pdf">
-                    🗎 Exercices
-                </a>
-
-		<a href="https://www.youtube.com/watch?v=2yOpmEcbS_Q">
-                    🎥 Vidéo 1 : tableau simple
-                </a>
-
-		<a href="https://www.youtube.com/watch?v=33fSc9-24-A&t=2s">
-                    🎥 Vidéo 2 : tableau double
-                </a>
-
-		<a href="../pdf/college/6e/6e_6_7_interrogation_2026_2027.pdf">
-                    📝 Interrogation
-                </a>
-
-            </div>
-
-        </div>
-
-	<div class="chapitre-card">
-
-            <h3>Chapitre 8 - Les nombres décimaux.</h3>
-
-            <div class="liens-pdf">
-
-		<a href="../pdf/college/6e/6e_8_act_intro_2026_2027.pdf">
-                    💡Activité d'introduction
-                </a>
-
-                <a href="../pdf/college/6e/6e_8_nombres_decimaux_2026_2027.pdf">
-                    🕮 Cours
-                </a>
-
-                <a href="../pdf/college/6e/6e_8_exos_2026_2027.pdf">
-                    🗎 Exercices
-                </a>
-
-		<a href="https://www.youtube.com/watch?v=i75HKdds3Gc&list=PLVUDmbpupCaoCaqvyj8RGx07Ak0HSjOHi&index=11">
-	
-		🎥 Vidéo 1
-                </a>
-
-		<a href="https://www.youtube.com/watch?v=uqBEfHwZTX8&list=PLVUDmbpupCaoCaqvyj8RGx07Ak0HSjOHi&index=12">
-	
-		🎥 Vidéo 2
-                </a>
-
-            </div>
-
-        </div>
-
-
-    </details>
-
-
-
-
-
-    <details>
-
-        <summary>Chapitres 9 à 16</summary>
-
-	<div class="chapitre-card">
-
-            <h3>Chapitre 9 - Notion d'angles.</h3>
-
-            <div class="liens-pdf">
-
-		<a href="../pdf/college/6e/6e_9_notion_angles_2026_2027.pdf">
-                    🕮 Cours
-                </a>
-
-                <a href="../pdf/college/6e/6e_9_exos_2026_2027.pdf">
-                    🗎 Exercices
-                </a>
-
-		<a href="https://www.youtube.com/watch?v=2VLzp0DzsrM&list=PLVUDmbpupCaqHaIpFwd14iD6BMA-op0pZ&index=3">
-	
-		🎥 Vidéo
-                </a>
-
-		
-
-            </div>
-
-        </div>
-
-	<div class="chapitre-card">
-
-            <h3>Chapitre 10 - Médiatrices.</h3>
-
-            <div class="liens-pdf">
-
-		<a href="../pdf/college/6e/6e_10_act_intro_2026_2027.pdf">
-                    💡Activité d'introduction
-                </a>
-
-		<a href="../pdf/college/6e/6e_10_mediatrice_2026_2027.pdf">
-                    🕮 Cours
-                </a>
-
-                <a href="../pdf/college/6e/6e_10_exos_2026_2027.pdf">
-                    🗎 Exercices
-                </a>
-
-		<a href="../pdf/college/6e/6e_10_exo_maison_2026_2027.pdf">
-                    🗎 Exercice maison
-                </a>
-
-		<a href="https://www.youtube.com/watch?v=aKy4obIcRCI">
-	
-		🎥 Vidéo 1
-                </a>
-
-		<a href="https://www.youtube.com/watch?v=9CCbE3eMSqM">
-	
-		🎥 Vidéo 2
-                </a>
-
-            </div>
-
-
-
-        </div>
-
-	<div class="chapitre-card">
-
-            <h3>Chapitre 11 - Repérage sur une demi-droite graduée.</h3>
-
-            <div class="liens-pdf">
-
-		<a href="../pdf/college/6e/6e_11_act_intro_2026_2027.pdf">
-                    💡Activité d'introduction
-                </a>
-
-		<a href="../pdf/college/6e/6e_11_reperage_droite_graduee_2026_2027.pdf">
-                    🕮 Cours
-                </a>
-
-                <a href="../pdf/college/6e/6e_11_exos_2026_2027.pdf">
-                    🗎 Exercices
-                </a>
-
-		<a href="https://www.youtube.com/watch?v=qabaDLOdk4I">
-	
-		🎥 Vidéo
-                </a>
-
-            </div>
-
-        </div>
-
-	<div class="chapitre-card">
-
-            <h3>Chapitre 12 - Comparaison de fractions.</h3>
-
-            <div class="liens-pdf">
-
-		<a href="../pdf/college/6e/">
-                    💡Activité d'introduction
-                </a>
-
-		<a href="../pdf/college/6e/">
-                    🕮 Cours
-                </a>
-
-                <a href="../pdf/college/6e/">
-                    🗎 Exercices
-                </a>
-
-		<a href="">
-	
-		🎥 Vidéo
-                </a>
-
-            </div>
-
-        </div>
-
-	<div class="chapitre-card">
-
-            <h3>Chapitre 13 - Mesurer et construire un angle.</h3>
-
-            <div class="liens-pdf">
-
-		<a href="../pdf/college/6e/">
-                    💡Activité d'introduction
-                </a>
-
-		<a href="../pdf/college/6e/">
-                    🕮 Cours
-                </a>
-
-                <a href="../pdf/college/6e/">
-                    🗎 Exercices
-                </a>
-
-		<a href="">
-	
-		🎥 Vidéo
-                </a>
-
-            </div>
-
-        </div>
-
-	<div class="chapitre-card">
-
-            <h3>Chapitre 14 - Additionner et soustraire des nombres décimaux.</h3>
-
-            <div class="liens-pdf">
-
-		<a href="../pdf/college/6e/">
-                    💡Activité d'introduction
-                </a>
-
-		<a href="../pdf/college/6e/">
-                    🕮 Cours
-                </a>
-
-                <a href="../pdf/college/6e/">
-                    🗎 Exercices
-                </a>
-
-		<a href="">
-	
-		🎥 Vidéo
-                </a>
-
-            </div>
-
-        </div>
-
-	<div class="chapitre-card">
-
-            <h3>Chapitre 15 - Proportionnalité.</h3>
-
-            <div class="liens-pdf">
-
-		<a href="../pdf/college/6e/">
-                    💡Activité d'introduction
-                </a>
-
-		<a href="../pdf/college/6e/">
-                    🕮 Cours
-                </a>
-
-                <a href="../pdf/college/6e/">
-                    🗎 Exercices
-                </a>
-
-		<a href="">
-	
-		🎥 Vidéo
-                </a>
-
-            </div>
-
-        </div>
-
-
-    </details>
-
-
-
-
-
-    <details>
-
-        <summary>Chapitre 17 à 24</summary>
-
-
-        
-    </details>
-
-
-
-
-
-    <details>
-
-        <summary>Chapitre 24 à 33</summary>
-
-
-        
-    </details>
-
-
-    <details>
-
-        <summary>DM</summary>
-
-
-        <div class="chapitre-card">
-
-            <div class="liens-pdf">
-
-                <a href="../pdf/college/6e/6e_DM1_2026_2027.pdf">
-                    DM n°1
-                </a>
-
-                <a href="../pdf/college/6e/6e_DM2_2026_2027.pdf">
-                    DM n°2
-                </a>
-
-                <a href="../pdf/college/6e/6e_DM3_2026_2027.pdf">
-                    DM n°3
-                </a>
-		
-		<a href="../pdf/college/6e/6e_DM4_tetraaide_2026_2027.pdf">
-                    DM n°4
-                </a>
-
-		<a href="../pdf/college/6e/6e_DM5_2026_2027.pdf">
-                    DM n°5
-                </a>
-
-		<a href="../pdf/college/6e/6e_DM6_sapin_2025_2026.pdf">
-                    DM n°6
-                </a>
-
-		<a href="../pdf/college/6e/6e_DM7_2026_2027.pdf">
-                    DM n°7
-                </a>
-
-            </div>
-
-        </div>
-
-
-    </details>
-
-<details>
-
-        <summary>DS</summary>
-
-
-        <div class="chapitre-card">
-
-	<h3>DS n°1</h3>
-
-            <div class="liens-pdf">
-
-                <a href="../pdf/college/6e/DS1/6e_DS1_preparation_2026_2027.pdf">
-                    Préparation au DS
-                </a>
-
-		<a href="../pdf/college/6e/DS1/6e_DS1_fiche_preparation_correction_2026_2027.pdf">
-                    Correction de la préparation au DS
-                </a>
-
-		<a href="../pdf/college/6e/DS1/6e_DS1_2026_2027.pdf">
-                    Sujet du DS
-                </a>
-
-            </div>
-
-		
-
-        </div>
-
-	<div class="chapitre-card">
-
-	<h3>DS n°2</h3>
-
-            <div class="liens-pdf">
-
-                <a href="../pdf/college/6e/DS2/6e_DS2_preparation_2026_2027.pdf">
-                    Préparation au DS
-                </a>
-
-		<a href="../pdf/college/6e/DS2/6e_DS2_preparation_correction_2026_2027.pdf">
-                    Correction de la préparation au DS
-                </a>
-
-		<a href="../pdf/college/6e/DS2/6e_DS2_2026_2027.pdf">
-                    Sujet du DS
-                </a>
-
-		
-
-            </div>
-
-		
-
-        </div>
-
-
-    </details>
-
-
-
-
-</section>
-
-
-
-
-
-
-
-
-</div>
-
-
 </main>
 
-
-
-
 <footer>
-
     <p>© 2026 - Maths en majuscules</p>
-
 </footer>
-
-
 
 <script>
 const conseilsParCode = {
     "6E-K3F58": {
         titre: "AWAD SIDDIG Yasmine",
-        pdf: "../pdf/college/6e/DM/6E-K3F58.pdf"
+        pdf: "../pdf/college/6e/DM/6E-K3F58.pdf",
+        competences: ["calculer n°1", "communiquer n°2"]
     },
     "6E-R7N24": {
         titre: "BOSSUT Nina",
-        pdf: "../pdf/college/6e/DM/6E-R7N24.pdf"
+        pdf: "../pdf/college/6e/DM/6E-R7N24.pdf",
+        competences: ["calculer n°1", "communiquer n°2"]
     },
     "6E-B9W61": {
         titre: "BOUYBAOUEN Mohamed",
-        pdf: "../pdf/college/6e/DM/6E-B9W61.pdf"
+        pdf: "../pdf/college/6e/DM/6E-B9W61.pdf",
+        competences: ["calculer n°1", "communiquer n°2"]
     },
     "6E-X5D83": {
         titre: "BOUZENOUNET Inelle",
-        pdf: "../pdf/college/6e/DM/6E-X5D83.pdf"
+        pdf: "../pdf/college/6e/DM/6E-X5D83.pdf",
+        competences: ["calculer n°1", "communiquer n°2"]
     },
     "6E-H2P47": {
         titre: "CHERCHOUR Adam",
-        pdf: "../pdf/college/6e/DM/6E-H2P47.pdf"
+        pdf: "../pdf/college/6e/DM/6E-H2P47.pdf",
+        competences: ["calculer n°1", "communiquer n°2"]
     },
     "6E-M8Y16": {
         titre: "DA SILVA Elisa",
-        pdf: "../pdf/college/6e/DM/6E-M8Y16.pdf"
+        pdf: "../pdf/college/6e/DM/6E-M8Y16.pdf",
+        competences: ["calculer n°1", "communiquer n°2"]
     },
     "6E-C3J92": {
         titre: "DEBAILLEUL Margaux",
-        pdf: "../pdf/college/6e/DM/6E-C3J92.pdf"
+        pdf: "../pdf/college/6e/DM/6E-C3J92.pdf",
+        competences: ["calculer n°1", "communiquer n°2"]
     },
     "6E-V6L35": {
         titre: "DIMITRIC Mila",
-        pdf: "../pdf/college/6e/DM/6E-V6L35.pdf"
+        pdf: "../pdf/college/6e/DM/6E-V6L35.pdf",
+        competences: ["calculer n°1", "communiquer n°2"]
     },
     "6E-A9Q74": {
         titre: "FAUBEL Morgane",
-        pdf: "../pdf/college/6e/DM/6E-A9Q74.pdf"
+        pdf: "../pdf/college/6e/DM/6E-A9Q74.pdf",
+        competences: ["calculer n°1", "communiquer n°2"]
     },
     "5E-P4V89": {
         titre: "ZIOUCHE Nelia",
-        pdf: "../pdf/college/6e/DM/5E-P4V89.pdf"
+        pdf: "../pdf/college/6e/DM/5E-P4V89.pdf",
+        competences: ["calculer n°1", "communiquer n°2"]
     },
     "6E-T5G28": {
         titre: "FRANCOIS Alix",
-        pdf: "../pdf/college/6e/DM/6E-T5G28.pdf"
+        pdf: "../pdf/college/6e/DM/6E-T5G28.pdf",
+        competences: ["calculer n°1", "communiquer n°2"]
     },
     "6E-N4X63": {
         titre: "HACHLOUF Mohamed",
-        pdf: "../pdf/college/6e/DM/6E-N4X63.pdf"
+        pdf: "../pdf/college/6e/DM/6E-N4X63.pdf",
+        competences: ["calculer n°1", "communiquer n°2"]
     },
     "6E-F7B19": {
         titre: "HASSANI Denya",
-        pdf: "../pdf/college/6e/DM/6E-F7B19.pdf"
+        pdf: "../pdf/college/6e/DM/6E-F7B19.pdf",
+        competences: ["calculer n°1", "communiquer n°2"]
     },
     "6E-W2K86": {
         titre: "HASSANI Shyrine",
-        pdf: "../pdf/college/6e/DM/6E-W2K86.pdf"
+        pdf: "../pdf/college/6e/DM/6E-W2K86.pdf",
+        competences: ["calculer n°1", "communiquer n°2"]
     },
     "6E-D6R41": {
         titre: "HOFLAND Ujins",
-        pdf: "../pdf/college/6e/DM/6E-D6R41.pdf"
+        pdf: "../pdf/college/6e/DM/6E-D6R41.pdf",
+        competences: ["calculer n°1", "communiquer n°2"]
     },
     "6E-P8H57": {
         titre: "JOURDAIN Benjamin",
-        pdf: "../pdf/college/6e/DM/6E-P8H57.pdf"
+        pdf: "../pdf/college/6e/DM/6E-P8H57.pdf",
+        competences: ["calculer n°1", "communiquer n°2"]
     },
     "6E-Y5M32": {
         titre: "LEBRUN Louison",
-        pdf: "../pdf/college/6e/DM/6E-Y5M32.pdf"
+        pdf: "../pdf/college/6e/DM/6E-Y5M32.pdf",
+        competences: ["calculer n°1", "communiquer n°2"]
     },
     "6E-G4V69": {
         titre: "LEROUX Léon",
-        pdf: "../pdf/college/6e/DM/6E-G4V69.pdf"
+        pdf: "../pdf/college/6e/DM/6E-G4V69.pdf",
+        competences: ["calculer n°1", "communiquer n°2"]
     },
     "6E-Q2C18": {
         titre: "MOLLIN Kamyl",
-        pdf: "../pdf/college/6e/DM/6E-Q2C18.pdf"
+        pdf: "../pdf/college/6e/DM/6E-Q2C18.pdf",
+        competences: ["calculer n°1", "communiquer n°2"]
     },
     "6E-L9T45": {
         titre: "MONTAIGNE Alice",
-        pdf: "../pdf/college/6e/DM/6E-L9T45.pdf"
+        pdf: "../pdf/college/6e/DM/6E-L9T45.pdf",
+        competences: ["calculer n°1", "communiquer n°2"]
     },
     "6E-J6A87": {
         titre: "PAYEN PIQUEMAL Luna",
-        pdf: "../pdf/college/6e/DM/6E-J6A87.pdf"
+        pdf: "../pdf/college/6e/DM/6E-J6A87.pdf",
+        competences: ["calculer n°1", "communiquer n°2"]
     },
     "6E-Z3N52": {
         titre: "PERCHE Chloé",
-        pdf: "../pdf/college/6e/DM/6E-Z3N52.pdf"
+        pdf: "../pdf/college/6e/DM/6E-Z3N52.pdf",
+        competences: ["calculer n°1", "communiquer n°2"]
     },
     "6E-E8W24": {
         titre: "TAMAGOULT Lyes",
-        pdf: "../pdf/college/6e/DM/6E-E8W24.pdf"
+        pdf: "../pdf/college/6e/DM/6E-E8W24.pdf",
+        competences: ["calculer n°1", "communiquer n°2"]
     },
     "6E-U5D71": {
         titre: "TANCHON Sixtine",
-        pdf: "../pdf/college/6e/DM/6E-U5D71.pdf"
+        pdf: "../pdf/college/6e/DM/6E-U5D71.pdf",
+        competences: ["calculer n°1", "communiquer n°2"]
     },
     "6E-C7Y43": {
         titre: "VANDENBROUCKE SENHAJI Louna",
-        pdf: "../pdf/college/6e/DM/6E-C7Y43.pdf"
+        pdf: "../pdf/college/6e/DM/6E-C7Y43.pdf",
+        competences: ["calculer n°1", "communiquer n°2"]
     },
     "6E-R4K68": {
         titre: "VANHULLE Adam",
-        pdf: "../pdf/college/6e/DM/6E-R4K68.pdf"
+        pdf: "../pdf/college/6e/DM/6E-R4K68.pdf",
+        competences: ["calculer n°1", "communiquer n°2"]
     },
     "6E-0001": {
         titre: "Mon Devoir Maison",
-        pdf: "../pdf/college/6e/DM/6E-0001.pdf"
-    },
+        pdf: "../pdf/college/6e/DM/6E-0001.pdf",
+        competences: ["calculer n°1", "communiquer n°2"]
+    }
 };
 
 let conseilsActuels = null;
@@ -876,6 +458,7 @@ let conseilsActuels = null;
 const formulaire = document.getElementById("formulaire-conseils");
 const champCode = document.getElementById("code-eleve");
 const message = document.getElementById("message-conseils");
+const zoneCompetences = document.getElementById("competences-conseils");
 const boutonPDF = document.getElementById("telecharger-pdf");
 
 formulaire.addEventListener("submit", function (event) {
@@ -886,24 +469,40 @@ formulaire.addEventListener("submit", function (event) {
 
     if (!conseilsActuels) {
         message.textContent = "Code inconnu. Vérifie ton code et réessaie.";
+        zoneCompetences.innerHTML = "";
         boutonPDF.hidden = true;
         return;
     }
 
     message.textContent = "Voici ton DM : " + conseilsActuels.titre;
+
+    const listeCompetences = Array.isArray(conseilsActuels.competences)
+        ? conseilsActuels.competences
+        : [];
+
+    if (listeCompetences.length > 0) {
+        const intro = document.createElement("p");
+        intro.textContent = "Tu travailleras sur les compétences :";
+
+        const ul = document.createElement("ul");
+        listeCompetences.forEach(function (comp) {
+            const li = document.createElement("li");
+            li.textContent = comp;
+            ul.appendChild(li);
+        });
+
+        zoneCompetences.replaceChildren(intro, ul);
+    } else {
+        zoneCompetences.innerHTML = "";
+    }
+
     boutonPDF.hidden = false;
 });
 
 boutonPDF.addEventListener("click", function () {
     if (!conseilsActuels || !conseilsActuels.pdf) return;
-    
-    window.open(conseilsActuels.pdf, "_blank");
+    window.open(conseilsActuels.pdf, "_blank", "noopener,noreferrer");
 });
 </script>
 </body>
-
-
-</body>
-
 </html>
-```
