@@ -8,1046 +8,393 @@
     <link rel="stylesheet" href="../styles/style.css">
 </head>
 
-
 <body>
 <header>
-<h1>Maths en Majuscules</h1>
-<nav>
-    <ul>
+    <h1>Maths en Majuscules</h1>
+    <nav>
+        <ul>
+            <li><a href="../index.html">Accueil</a></li>
 
-        <li><a href="../index.html">Accueil</a></li>
+            <li class="dropdown">
+                <a href="../cours-college/index.html">Collège</a>
+                <ul class="dropdown-menu">
+                    <li><a href="../cours-college/6e.html">6e</a></li>
+                    <li><a href="../cours-college/5e.html">5e</a></li>
+                    <li><a href="../cours-college/3e.html">3e</a></li>
+                </ul>
+            </li>
 
-        <li class="dropdown">
-            <a href="../cours-college/index.html">Collège</a>
-            <ul class="dropdown-menu">
-                <li><a href="../cours-college/6e.html">6e</a></li>
-		<li><a href="../cours-college/5e.html">5e</a></li>
-		<li><a href="../cours-college/3e.html">3e</a></li>
-            </ul>
-        </li>
+            <li class="dropdown">
+                <a href="../cours-lycee/index.html">Lycée</a>
+                <ul class="dropdown-menu">
+                    <li><a href="../cours-lycee/2nd.html">2nde</a></li>
+                    <li><a href="../cours-lycee/1ere.html">1ère</a></li>
+                    <li><a href="../cours-lycee/Tle.html">Terminale</a></li>
+                </ul>
+            </li>
 
-        <li class="dropdown">
-            <a href="../cours-lycee/index.html">Lycée</a>
-            <ul class="dropdown-menu">
-                <li><a href="../cours-lycee/2nd.html">2nde</a></li>
-                <li><a href="../cours-lycee/1ere.html">1ère</a></li>
-                <li><a href="../cours-lycee/Tle.html">Terminale</a></li>
-            </ul>
-        </li>
-<li class="dropdown">
-	<a href="../agregation/index.html">Agrégation</a>
+            <li class="dropdown">
+                <a href="../agregation/index.html">Agrégation</a>
+                <ul class="dropdown-menu">
+                    <li><a href="../agregation/algebre1.html">Leçons d'algèbre 101-133</a></li>
+                    <li><a href="../pdf/agregation/agreg_tableau_301_329.pdf">Planches d'exercices 301-329</a></li>
+                    <li><a href="../agregation/analyse2.html">Leçons d'analyse 201-233</a></li>
+                    <li><a href="../pdf/agregation/agreg_tableau_401_434.pdf">Planches d'exercices 401-434</a></li>
+                </ul>
+            </li>
 
-<ul class="dropdown-menu">
-                <li><a href="../agregation/algebre1.html">Leçons d'algèbre 101-133</a></li>
-                <li><a href="../pdf/agregation/agreg_tableau_301_329.pdf">Planches d'exercices 301-329</a></li>
-                <li><a href="../agregation/analyse2.html">Leçons d'analyse 201-233</a></li>
-                <li><a href="../pdf/agregation/agreg_tableau_401_434.pdf">Planches d'exercices 401-434</a></li>
-
-            </ul>
-
-        <li><a href="../a-propos/index.html">À propos</a></li>
-
-        <li><a href="../contact/index.html">Contact</a></li>
-
-    </ul>
-</nav>
-
+            <li><a href="../a-propos/index.html">À propos</a></li>
+            <li><a href="../contact/index.html">Contact</a></li>
+        </ul>
+    </nav>
 </header>
 
 <main>
+    <section class="intro">
+        <h2>Mathématiques - Classe de 5ème</h2>
+        <p>
+            Cliquez sur le lien ci-contre pour accéder à la progression de Mathématiques - niveau 5ème :
+            <a href="5e_progression.pdf">Progression</a>.
+        </p>
+    </section>
 
-<section class="intro">
+    <div class="page-6e">
+        <section class="menu-chapitres">
+            <div class="chapitre-card">
+                <div class="recherche-conseils">
+                    <h3>🎯 Mon DM personnalisé</h3>
+                    <p>
+                        Saisis le code indiqué sur ta fiche pour obtenir l'énoncé de ton DM personnalisé.
+                    </p>
 
-    <h2>Mathématiques - Classe de 5ème</h2>
+                    <form id="formulaire-conseils">
+                        <label for="code-eleve">Mon code personnel :</label>
+                        <input
+                            type="text"
+                            id="code-eleve"
+                            placeholder="Exemple : 5E-0001"
+                            autocomplete="off"
+                            required
+                        >
+                        <button type="submit">Obtenir mon DM</button>
+                    </form>
 
-    <p>
-        Cliquez sur le lien ci-contre pour accéder à la progression de Mathématiques - niveau 5ème : <a href="5e_progression.pdf">Progression</a>.
-    </p>
+                    <p id="message-conseils" role="status"></p>
+                    <div id="competences-conseils" aria-live="polite"></div>
 
-</section>
+                    <button id="telecharger-pdf" type="button" hidden>
+                        Télécharger en PDF
+                    </button>
+                </div>
+            </div>
 
+            <!-- Carte 2 : automatismes et informatique -->
+            <div class="chapitre-card">
+                <div class="liens-pdf">
+                    <a href="../pdf/college/5e/5e_automatismes_2026_2027.pdf">⚙️ Automatismes</a>
+                    <a href="../pdf/college/5e/5e_livret_scratch_2026_2027.pdf">💻 Livret informatique</a>
+                </div>
+            </div>
 
+            <details>
+                <summary>Chapitres 1 à 5</summary>
 
-<div class="page-6e">
+                <div class="chapitre-card">
+                    <h3>Chapitre 1 - Enchaînements d'opérations</h3>
+                    <div class="liens-pdf">
+                        <a href="../pdf/college/5e/5e_1_act_2026_2027.pdf">💡 Activité d'introduction</a>
+                        <a href="../pdf/college/5e/5e_1_enchainements_operations_2026_2027.pdf">🕮 Cours</a>
+                        <a href="../pdf/college/5e/5e_1_exos_2026_2027.pdf">🗎 Exercices</a>
+                        <a href="../pdf/college/5e/5e_1_ceintures_priorites_2025_2026.pdf">🥋 Ceintures</a>
+                        <a href="../pdf/college/5e/5e_1_interrogation_2026_2027.pdf">📝 Interrogation</a>
+                    </div>
+                </div>
 
+                <div class="chapitre-card">
+                    <h3>Chapitre 2 - Médiatrices d'un triangle</h3>
+                    <div class="liens-pdf">
+                        <a href="../pdf/college/5e/5e_2_act_intro_2026_2027.pdf">💡 Activité d'introduction</a>
+                        <a href="../pdf/college/5e/5e_2_médiatrices_2026_2027.pdf">🕮 Cours</a>
+                        <a href="../pdf/college/5e/5e_2_exos_2026_2027.pdf">🗎 Exercices</a>
+                        <a href="../pdf/college/5e/5e_2_interrogation_2026_2027.pdf">📝 Interrogation</a>
+                    </div>
+                </div>
 
-<section class="menu-chapitres">
-	
-    <div class="chapitre-card">
+                <div class="chapitre-card">
+                    <h3>Chapitre 3 - Ecriture fractionnaire, proportion</h3>
+                    <div class="liens-pdf">
+                        <a href="../pdf/college/5e/5e_3_act_intro_2026_2027.pdf">💡 Activité d'introduction</a>
+                        <a href="../pdf/college/5e/5e_3_ecriture_frationnaire_proportion_2026_2027.pdf">🕮 Cours</a>
+                        <a href="../pdf/college/5e/5e_3_exos_2026_2027.pdf">🗎 Exercices</a>
+                        <a href="../pdf/college/5e/5e_3_interrogation_2026_2027.pdf">📝 Interrogation</a>
+                    </div>
+                </div>
 
-        <div class="recherche-conseils">
-            <h3>🎯 Mon DM personnalisé</h3>
+                <div class="chapitre-card">
+                    <h3>Chapitre 4 - Angles et droites parallèles</h3>
+                    <div class="liens-pdf">
+                        <a href="../pdf/college/5e/5e_4_act_intro_orale_2024_2025.ggb">💡 Activité d'introduction geogebra</a>
+                        <a href="../pdf/college/5e/5e_4_angles_droites_paralleles_2026_2027.pdf">🕮 Cours</a>
+                        <a href="../pdf/college/5e/5e_4_exos_2026_2027.pdf">🗎 Exercices</a>
+                    </div>
+                </div>
 
-            <p>
-                Saisis le code indiqué sur ta fiche pour obtenir
-                l'énoncé de ton DM personnalisé.
-            </p>
+                <div class="chapitre-card">
+                    <h3>Chapitre 5 - Puissances</h3>
+                    <div class="liens-pdf">
+                        <a href="../pdf/college/5e/5e_5_act_intro_2026_2027.pdf">💡 Activité d'introduction</a>
+                        <a href="../pdf/college/5e/5e_5_puissances_2026_2027.pdf">🕮 Cours</a>
+                        <a href="../pdf/college/5e/5e_5_exos_2026_2027.pdf">🗎 Exercices</a>
+                        <a href="https://www.youtube.com/watch?v=LRwKl3bt_-w">🎥 Vidéo explicative du cours</a>
+                        <a href="../pdf/college/5e/5e_5_6_interrogation_2026_2027.pdf">📝 Interrogation</a>
+                    </div>
+                </div>
+            </details>
 
-            <form id="formulaire-conseils">
-                <label for="code-eleve">Mon code personnel :</label>
+            <details>
+                <summary>Chapitres 6 à 10</summary>
 
-                <input
-                    type="text"
-                    id="code-eleve"
-                    placeholder="Exemple : 5E-0001"
-                    autocomplete="off"
-                    required
-                >
+                <div class="chapitre-card">
+                    <h3>Chapitre 6 - Proportionnalité</h3>
+                    <div class="liens-pdf">
+                        <a href="../pdf/college/5e/5e_6_act_intro_2026_2027.pdf">💡 Activité d'introduction</a>
+                        <a href="../pdf/college/5e/5e_6_proportionnalite_2026_2027.pdf">🕮 Cours</a>
+                        <a href="../pdf/college/5e/5e_6_exos_2026_2027.pdf">🗎 Exercices</a>
+                        <a href="https://www.youtube.com/watch?v=xzh9846HI0w&t=5s">🎥 Vidéo explicative du cours</a>
+                        <a href="https://view.genially.com/5ebe7d908e243b0d5a32d249">?? Quizz de révisions ??</a>
+                        <a href="../pdf/college/5e/5e_5_6_interrogation_2026_2027.pdf">📝 Interrogation</a>
+                    </div>
+                </div>
 
-                <button type="submit">
-                    Obtenir mon DM
-                </button>
-            </form>
+                <div class="chapitre-card">
+                    <h3>Chapitre 7 - Triangles</h3>
+                    <div class="liens-pdf">
+                        <a href="../pdf/college/5e/5e_7_triangles_2026_2027.pdf">🕮 Cours</a>
+                        <a href="../pdf/college/5e/5e_7_exos_2026_2027.pdf">🗎 Exercices</a>
+                        <a href="../pdf/college/5e/5e_7_ceintures_triangles_2026_2027.pdf">🥋 Ceintures</a>
+                        <a href="https://www.youtube.com/watch?v=S1vCp-O7fbw">🎥 Vidéo explicative du cours</a>
+                    </div>
+                </div>
 
-            <p id="message-conseils" role="status"></p>
+                <div class="chapitre-card">
+                    <h3>Chapitre 8 - Expressions littérales</h3>
+                    <div class="liens-pdf">
+                        <a href="../pdf/college/5e/5e_8_act_intro_2026_2027.pdf">💡 Activité d'introduction</a>
+                        <a href="../pdf/college/5e/5e_8_expressions_litterales_2026_2027.pdf">🕮 Cours</a>
+                        <a href="../pdf/college/5e/5e_8_exos_2026_2027.pdf">🗎 Exercices</a>
+                        <a href="../pdf/college/5e/5e_8_exercice_maison_carrés_bordés_version_eleve_2026_2027.pdf">🗎 Carrés bordés</a>
+                        <a href="../pdf/college/5e/5e_8_exo_prise_initiative_2026_2027.pdf">🗎 Prise d'initiative</a>
+                        <a href="https://www.youtube.com/watch?v=mbG8a5Uae30&list=PLVUDmbpupCapuHDg65cf4sNTNkYXVVGP-">🎥 Vidéo 1</a>
+                        <a href="https://www.youtube.com/watch?v=FOSVfFdDi7w&list=PLVUDmbpupCapuHDg65cf4sNTNkYXVVGP-&index=3">🎥 Vidéo 2</a>
+                        <a href="https://www.youtube.com/watch?v=ByzozWOSOAY">🎥 Vidéo 3</a>
+                    </div>
+                </div>
 
-            <button id="telecharger-pdf" type="button" hidden>
-                Télécharger en PDF
-            </button>
-        </div>
+                <div class="chapitre-card">
+                    <h3>Chapitre 9 - Définition et propriétés du parallélogramme.</h3>
+                    <div class="liens-pdf">
+                        <a href="../pdf/college/6e/">💡 Activité d'introduction</a>
+                        <a href="../pdf/college/6e/">🕮 Cours</a>
+                        <a href="../pdf/college/6e/">🗎 Exercices</a>
+                        <a href="">🎥 Vidéo</a>
+                    </div>
+                </div>
 
+                <div class="chapitre-card">
+                    <h3>Chapitre 10 - Introduction aux nomnbres relatifs.</h3>
+                    <div class="liens-pdf">
+                        <a href="../pdf/college/6e/">💡 Activité d'introduction</a>
+                        <a href="../pdf/college/6e/">🕮 Cours</a>
+                        <a href="../pdf/college/6e/">🗎 Exercices</a>
+                        <a href="">🎥 Vidéo</a>
+                    </div>
+                </div>
+
+                <div class="chapitre-card">
+                    <h3>Chapitre 11 - Représentations de données.</h3>
+                    <div class="liens-pdf">
+                        <a href="../pdf/college/6e/">💡 Activité d'introduction</a>
+                        <a href="../pdf/college/6e/">🕮 Cours</a>
+                        <a href="../pdf/college/6e/">🗎 Exercices</a>
+                        <a href="">🎥 Vidéo</a>
+                    </div>
+                </div>
+
+                <div class="chapitre-card">
+                    <h3>Chapitre 12 - La symétrie centrale.</h3>
+                    <div class="liens-pdf">
+                        <a href="../pdf/college/6e/">💡 Activité d'introduction</a>
+                        <a href="../pdf/college/6e/">🕮 Cours</a>
+                        <a href="../pdf/college/6e/">🗎 Exercices</a>
+                        <a href="">🎥 Vidéo</a>
+                    </div>
+                </div>
+
+                <div class="chapitre-card">
+                    <h3>Chapitre 13 - Probabilités.</h3>
+                    <div class="liens-pdf">
+                        <a href="../pdf/college/6e/">💡 Activité d'introduction</a>
+                        <a href="../pdf/college/6e/">🕮 Cours</a>
+                        <a href="../pdf/college/6e/">🗎 Exercices</a>
+                        <a href="">🎥 Vidéo</a>
+                    </div>
+                </div>
+
+                <div class="chapitre-card">
+                    <h3>Chapitre 14 - Hauteurs et médiatrices.</h3>
+                    <div class="liens-pdf">
+                        <a href="../pdf/college/6e/">💡 Activité d'introduction</a>
+                        <a href="../pdf/college/6e/">🕮 Cours</a>
+                        <a href="../pdf/college/6e/">🗎 Exercices</a>
+                        <a href="">🎥 Vidéo</a>
+                    </div>
+                </div>
+
+                <div class="chapitre-card">
+                    <h3>Chapitre 15 - Repérage sur une droite graduée et dans le plan.</h3>
+                    <div class="liens-pdf">
+                        <a href="../pdf/college/6e/">💡 Activité d'introduction</a>
+                        <a href="../pdf/college/6e/">🕮 Cours</a>
+                        <a href="../pdf/college/6e/">🗎 Exercices</a>
+                        <a href="">🎥 Vidéo</a>
+                    </div>
+                </div>
+            </details>
+
+            <details>
+                <summary>Chapitre 11 à 15</summary>
+            </details>
+
+            <details>
+                <summary>Chapitre 16 à 20</summary>
+            </details>
+
+            <details>
+                <summary>Chapitre 21 à 28</summary>
+            </details>
+
+            <details>
+                <summary>DM</summary>
+                <div class="chapitre-card">
+                    <div class="liens-pdf">
+                        <a href="../pdf/college/5e/5e_DM1_revisions_2026_2027.pdf">DM n°1</a>
+                        <a href="../pdf/college/5e/5e_DM2_enchainement_operation_2026_2027.pdf">DM n°2</a>
+                        <a href="../pdf/college/5e/5e_DM3_mediatrice_proportion_2026_2027.pdf">DM n°3</a>
+                        <a href="../pdf/college/5e/5e_DM4_perimetre_conversion_longueur_2026_2027.pdf">DM n°4</a>
+                        <a href="../pdf/college/5e/5e_DM5_scratch_le_pirate_2026_2027.pdf">DM n°5</a>
+                        <a href="../pdf/college/5e/5e_DM6_nombres_relatifs_expression_litterale_2026_2027.pdf">DM n°6</a>
+                        <a href="../pdf/college/5e/5e_DM7_2026_2027.pdf">DM n°7</a>
+                    </div>
+                </div>
+            </details>
+
+            <details>
+                <summary>DS</summary>
+                <div class="chapitre-card">
+                    <h3>DS n°1</h3>
+                    <div class="liens-pdf">
+                        <a href="../pdf/college/5e/DS1/5e_DS1_preparation_2026_2027.pdf">Préparation au DS n°1</a>
+                        <a href="../pdf/college/5e/DS1/5e_fiche_preparation_DS_correction.pdf">Correction de la préparation au DS n°1</a>
+                        <a href="../pdf/college/5e/DS1/5e_DS1A_2026_2027.pdf">Sujet A</a>
+                        <a href="../pdf/college/5e/DS1/5e_DS1B_2026_2027.pdf">Sujet B</a>
+                        <a href="../pdf/college/5e/DS1/5e_DS1Adapte_2026_2027.pdf">Sujet adapté</a>
+                        <a href="../pdf/college/5e/DS1/5e_DS1_correctionA_2026_2027.pdf">Correction sujet A</a>
+                        <a href="../pdf/college/5e/DS1/5e_DS1_correctionB_2026_2027.pdf">Correction sujet B</a>
+                    </div>
+                </div>
+
+                <div class="chapitre-card">
+                    <h3>DS n°2</h3>
+                    <div class="liens-pdf">
+                        <a href="../pdf/college/5e/DS2/5e_DS2_preparation_2026_2027.pdf">Préparation au DS n°2</a>
+                        <a href="../pdf/college/5e/DS2/5e_DS2_preparation_correction_2026_2027.pdf">Correction de la préparation au DS n°2</a>
+                        <a href="../pdf/college/5e/DS2/5e_DS2_2026_2027.pdf">Sujet du DS (avec sujet adapté)</a>
+                    </div>
+                </div>
+            </details>
+        </section>
     </div>
-
-    <!-- Carte 2 : automatismes et informatique -->
-    <div class="chapitre-card">
-
-        <div class="liens-pdf">
-
-            <a href="../pdf/college/5e/5e_automatismes_2026_2027.pdf">
-                ⚙️ Automatismes
-            </a>
-
-            <a href="../pdf/college/5e/5e_livret_scratch_2026_2027.pdf">
-                💻 Livret informatique
-            </a>
-
-        </div>
-
-    </div>
-
-
-
-   	</details>
-
-    <details>
-
-        <summary>Chapitres 1 à 5</summary>
-
-
-        <div class="chapitre-card">
-
-            <h3>Chapitre 1 - Enchaînements d'opérations</h3>
-
-            <div class="liens-pdf">
-
-		<a href="../pdf/college/5e/5e_1_act_2026_2027.pdf">
-                    💡Activité d'introduction
-                </a>
-
-                <a href="../pdf/college/5e/5e_1_enchainements_operations_2026_2027.pdf">
-                    🕮 Cours
-                </a>
-
-                <a href="../pdf/college/5e/5e_1_exos_2026_2027.pdf"> 
-                    🗎 Exercices
-                </a>
-
-		<a href="../pdf/college/5e/5e_1_ceintures_priorites_2025_2026.pdf"> 
-                    🥋 Ceintures
-                </a>
-
-		<a href="../pdf/college/5e/5e_1_interrogation_2026_2027.pdf"> 
-                    📝 Interrogation
-                </a>
-		
-
-            </div>
-
-        </div>
-
-
-
-        <div class="chapitre-card">
-
-            <h3>Chapitre 2 - Médiatrices d'un triangle</h3>
-
-            <div class="liens-pdf">
-
-		<a href="../pdf/college/5e/5e_2_act_intro_2026_2027.pdf">
-                    💡Activité d'introduction
-                </a>
-
-                <a href="../pdf/college/5e/5e_2_médiatrices_2026_2027.pdf">
-                    🕮 Cours
-                </a>
-
-                <a href="../pdf/college/5e/5e_2_exos_2026_2027.pdf">
-                    🗎 Exercices
-                </a>
-
-		<a href="../pdf/college/5e/5e_2_interrogation_2026_2027.pdf"> 
-                    📝 Interrogation
-                </a>
-
-            </div>
-
-        </div>
-
-	<div class="chapitre-card">
-
-            <h3>Chapitre 3 - Ecriture fractionnaire, proportion</h3>
-
-            <div class="liens-pdf">
-
-		<a href="../pdf/college/5e/5e_3_act_intro_2026_2027.pdf">
-                    💡Activité d'introduction
-                </a>
-
-                <a href="../pdf/college/5e/5e_3_ecriture_frationnaire_proportion_2026_2027.pdf">
-                    🕮 Cours
-                </a>
-
-                <a href="../pdf/college/5e/5e_3_exos_2026_2027.pdf">
-                    🗎 Exercices
-                </a>
-
-		<a href="../pdf/college/5e/5e_3_interrogation_2026_2027.pdf"> 
-                    📝 Interrogation
-                </a>
-
-
-            </div>
-
-        </div>
-
-	<div class="chapitre-card">
-
-            <h3>Chapitre 4 - Angles et droites parallèles</h3>
-
-            <div class="liens-pdf">
-
-		<a href="../pdf/college/5e/5e_4_act_intro_orale_2024_2025.ggb">
-                    💡Activité d'introduction geogebra
-                </a>
-
-                <a href="../pdf/college/5e/5e_4_angles_droites_paralleles_2026_2027.pdf">
-                    🕮 Cours
-                </a>
-
-                <a href="../pdf/college/5e/5e_4_exos_2026_2027.pdf">
-
-                    🗎 Exercices
-		</a>
-
-            </div>
-
-        </div>
-
-	<div class="chapitre-card">
-
-            <h3>Chapitre 5 - Puissances</h3>
-
-            <div class="liens-pdf">
-
-		<a href="../pdf/college/5e/5e_5_act_intro_2026_2027.pdf">
-                    💡Activité d'introduction
-                </a>
-
-                <a href="../pdf/college/5e/5e_5_puissances_2026_2027.pdf">
-                    🕮 Cours
-                </a>
-		<a href="../pdf/college/5e/5e_5_exos_2026_2027.pdf">
-                    🗎 Exercices
-                </a>
-		
-
-		<a href="https://www.youtube.com/watch?v=LRwKl3bt_-w">
-                    🎥 Vidéo explicative du cours
-                </a>
-
-		<a href="../pdf/college/5e/5e_5_6_interrogation_2026_2027.pdf"> 
-                    📝 Interrogation
-                </a>
-
-            </div>
-
-        </div>
-
-
-
-    </details>
-
-
-    <details>
-
-        <summary>Chapitres 6 à 10</summary>
-
-    
-
-
-	<div class="chapitre-card">
-
-            <h3>Chapitre 6 - Proportionnalité</h3>
-
-            <div class="liens-pdf">
-
-		<a href="../pdf/college/5e/5e_6_act_intro_2026_2027.pdf">
-                    💡Activité d'introduction
-                </a>
-
-                <a href="../pdf/college/5e/5e_6_proportionnalite_2026_2027.pdf">
-                    🕮 Cours
-                </a>
-		<a href="../pdf/college/5e/5e_6_exos_2026_2027.pdf">
-                    🗎 Exercices
-                </a>
-
-		
-		<a href="https://www.youtube.com/watch?v=xzh9846HI0w&t=5s">
-                    🎥 Vidéo explicative du cours
-                </a>
-
-		<a href="https://view.genially.com/5ebe7d908e243b0d5a32d249
-">
-                    ?? Quizz de révisions ??
-                </a>
-
-		<a href="../pdf/college/5e/5e_5_6_interrogation_2026_2027.pdf"> 
-                    📝 Interrogation
-                </a>
-
-
-            </div>
-
-        </div>
-
-	<div class="chapitre-card">
-
-            <h3>Chapitre 7 - Triangles</h3>
-
-            <div class="liens-pdf">
-
-                <a href="../pdf/college/5e/5e_7_triangles_2026_2027.pdf">
-                    🕮 Cours
-                </a>
-		<a href="../pdf/college/5e/5e_7_exos_2026_2027.pdf">
-                    🗎 Exercices
-                </a>
-
-		<a href="../pdf/college/5e/5e_7_ceintures_triangles_2026_2027.pdf">
-                    🥋 Ceintures
-                </a>
-
-		
-		<a href="https://www.youtube.com/watch?v=S1vCp-O7fbw">
-                    🎥 Vidéo explicative du cours
-                </a>
-
-
-            </div>
-
-        </div>
-
-	<div class="chapitre-card">
-
-            <h3>Chapitre 8 - Expressions littérales</h3>
-
-		<div class="liens-pdf">
-
-		<a href="../pdf/college/5e/5e_8_act_intro_2026_2027.pdf">
-                    💡Activité d'introduction
-                </a>
-
-                <a href="../pdf/college/5e/5e_8_expressions_litterales_2026_2027.pdf">
-                    🕮 Cours
-                </a>
-		<a href="../pdf/college/5e/5e_8_exos_2026_2027.pdf">
-                    🗎 Exercices
-                </a>
-
-		<a href="../pdf/college/5e/5e_8_exercice_maison_carrés_bordés_version_eleve_2026_2027.pdf">
-                    🗎 Carrés bordés
-                </a>
-
-		<a href="../pdf/college/5e/5e_8_exo_prise_initiative_2026_2027.pdf">
-                    🗎 Prise d'initiative
-                </a>
-
-		<a href="https://www.youtube.com/watch?v=mbG8a5Uae30&list=PLVUDmbpupCapuHDg65cf4sNTNkYXVVGP-">
-                    🎥 Vidéo 1
-                </a>
-
-		<a href="https://www.youtube.com/watch?v=FOSVfFdDi7w&list=PLVUDmbpupCapuHDg65cf4sNTNkYXVVGP-&index=3
-">
-                    🎥 Vidéo 2
-                </a>
-
-		<a href="https://www.youtube.com/watch?v=ByzozWOSOAY">
-                    🎥 Vidéo 3
-                </a>
-
-
-
-
-            </div>
-
-        </div>
-
-<div class="chapitre-card">
-
-            <h3>Chapitre 9 - Définition et propriétés du parallélogramme.</h3>
-
-            <div class="liens-pdf">
-
-		<a href="../pdf/college/6e/">
-                    💡Activité d'introduction
-                </a>
-
-		<a href="../pdf/college/6e/">
-                    🕮 Cours
-                </a>
-
-                <a href="../pdf/college/6e/">
-                    🗎 Exercices
-                </a>
-
-		<a href="">
-	
-		🎥 Vidéo
-                </a>
-
-            </div>
-
-        </div>
-
-	<div class="chapitre-card">
-
-            <h3>Chapitre 10 - Introduction aux nomnbres relatifs.</h3>
-
-            <div class="liens-pdf">
-
-		<a href="../pdf/college/6e/">
-                    💡Activité d'introduction
-                </a>
-
-		<a href="../pdf/college/6e/">
-                    🕮 Cours
-                </a>
-
-                <a href="../pdf/college/6e/">
-                    🗎 Exercices
-                </a>
-
-		<a href="">
-	
-		🎥 Vidéo
-                </a>
-
-            </div>
-
-        </div>
-
-	<div class="chapitre-card">
-
-            <h3>Chapitre 11 - Représentations de données.</h3>
-
-            <div class="liens-pdf">
-
-		<a href="../pdf/college/6e/">
-                    💡Activité d'introduction
-                </a>
-
-		<a href="../pdf/college/6e/">
-                    🕮 Cours
-                </a>
-
-                <a href="../pdf/college/6e/">
-                    🗎 Exercices
-                </a>
-
-		<a href="">
-	
-		🎥 Vidéo
-                </a>
-
-            </div>
-
-        </div>
-
-	<div class="chapitre-card">
-
-            <h3>Chapitre 12 - La symétrie centrale.</h3>
-
-            <div class="liens-pdf">
-
-		<a href="../pdf/college/6e/">
-                    💡Activité d'introduction
-                </a>
-
-		<a href="../pdf/college/6e/">
-                    🕮 Cours
-                </a>
-
-                <a href="../pdf/college/6e/">
-                    🗎 Exercices
-                </a>
-
-		<a href="">
-	
-		🎥 Vidéo
-                </a>
-
-            </div>
-
-        </div>
-
-	<div class="chapitre-card">
-
-            <h3>Chapitre 13 - Probabilités.</h3>
-
-            <div class="liens-pdf">
-
-		<a href="../pdf/college/6e/">
-                    💡Activité d'introduction
-                </a>
-
-		<a href="../pdf/college/6e/">
-                    🕮 Cours
-                </a>
-
-                <a href="../pdf/college/6e/">
-                    🗎 Exercices
-                </a>
-
-		<a href="">
-	
-		🎥 Vidéo
-                </a>
-
-            </div>
-
-        </div>
-
-	<div class="chapitre-card">
-
-            <h3>Chapitre 14 - Hauteurs et médiatrices.</h3>
-
-            <div class="liens-pdf">
-
-		<a href="../pdf/college/6e/">
-                    💡Activité d'introduction
-                </a>
-
-		<a href="../pdf/college/6e/">
-                    🕮 Cours
-                </a>
-
-                <a href="../pdf/college/6e/">
-                    🗎 Exercices
-                </a>
-
-		<a href="">
-	
-		🎥 Vidéo
-                </a>
-
-            </div>
-
-        </div>
-
-	<div class="chapitre-card">
-
-            <h3>Chapitre 15 - Repérage sur une droite graduée et dans le plan.</h3>
-
-            <div class="liens-pdf">
-
-		<a href="../pdf/college/6e/">
-                    💡Activité d'introduction
-                </a>
-
-		<a href="../pdf/college/6e/">
-                    🕮 Cours
-                </a>
-
-                <a href="../pdf/college/6e/">
-                    🗎 Exercices
-                </a>
-
-		<a href="">
-	
-		🎥 Vidéo
-                </a>
-
-            </div>
-
-        </div>
-
-	</details> 	
-
-    <details>
-
-        <summary>Chapitre 11 à 15</summary>
-
-
-        
-    </details>
-
-
-
-
-
-    <details>
-
-        <summary>Chapitre 16 à 20</summary>
-
-
-        
-    </details>
-
-	
-    <details>
-
-        <summary>Chapitre 21 à 28</summary>
-
-
-        
-    </details>
-
-
-    <details>
-
-        <summary>DM</summary>
-
-
-        <div class="chapitre-card">
-
-            <div class="liens-pdf">
-
-                <a href="../pdf/college/5e/5e_DM1_revisions_2026_2027.pdf">
-                    DM n°1
-                </a>
-
-                <a href="../pdf/college/5e/5e_DM2_enchainement_operation_2026_2027.pdf">
-                    DM n°2
-                </a>
-
-                <a href="../pdf/college/5e/5e_DM3_mediatrice_proportion_2026_2027.pdf">
-                    DM n°3
-                </a>
-
-		<a href="../pdf/college/5e/5e_DM4_perimetre_conversion_longueur_2026_2027.pdf">
-                    DM n°4
-                </a>
-
-		<a href="../pdf/college/5e/5e_DM5_scratch_le_pirate_2026_2027.pdf">
-                    DM n°5
-                </a>
-
-		<a href="../pdf/college/5e/5e_DM6_nombres_relatifs_expression_litterale_2026_2027.pdf">
-                    DM n°6
-                </a>
-
-		<a href="../pdf/college/5e/5e_DM7_2026_2027.pdf">
-                    DM n°7
-                </a>
-
-            </div>
-
-        </div>
-
-
-    </details>
-
-<details>
-
-        <summary>DS</summary>
-
-
-        <div class="chapitre-card">
-
-	<h3>DS n°1</h3>
-
-            <div class="liens-pdf">
-
-                <a href="../pdf/college/5e/DS1/5e_DS1_preparation_2026_2027.pdf">
-                    Préparation au DS n°1
-                </a>
-
-		<a href="../pdf/college/5e/DS1/5e_fiche_preparation_DS_correction.pdf">
-                    Correction de la préparation au DS n°1
-                </a>
-
-		<a href="../pdf/college/5e/DS1/5e_DS1A_2026_2027.pdf">
-                    Sujet A
-                </a>
-
-		<a href="../pdf/college/5e/DS1/5e_DS1B_2026_2027.pdf">
-                    Sujet B
-                </a>
-
-		<a href="../pdf/college/5e/DS1/5e_DS1Adapte_2026_2027.pdf">
-                    Sujet adapté
-                </a>
-
-		<a href="../pdf/college/5e/DS1/5e_DS1_correctionA_2026_2027.pdf">
-                    Correction sujet A
-                </a>
-
-		<a href="../pdf/college/5e/DS1/5e_DS1_correctionB_2026_2027.pdf">
-                    Correction sujet B
-                </a>
-
-            </div>
-
-
-        </div>
-
-	<div class="chapitre-card">
-
-	<h3>DS n°2</h3>
-
-            <div class="liens-pdf">
-
-                <a href="../pdf/college/5e/DS2/5e_DS2_preparation_2026_2027.pdf">
-                    Préparation au DS n°2
-                </a>
-
-		<a href="../pdf/college/5e/DS2/5e_DS2_preparation_correction_2026_			2027.pdf">
-                    Correction de la préparation au DS n°2
-                </a>
-
-		<a href="../pdf/college/5e/DS2/5e_DS2_2026_2027.pdf">
-                    Sujet du DS (avec sujet adapté)
-                </a>
-
-            </div>
-
-
-        </div>
-
-
-    </details>
-
-
-
-</section>
-
-
-
-
-
-
-
-
-</div>
-
-
 </main>
 
-
-
-
 <footer>
-
     <p>© 2026 - Maths en majuscules</p>
-
 </footer>
-
 
 <script>
 const conseilsParCode = {
-    "5E-K7M42": {
-        titre: "Alessio AQUILANO",
-        pdf: "../pdf/college/5e/DM/5E-K7M42.pdf"
-    },
-    "5E-P9R31": {
-        titre: "Julie BARANIECKI",
-        pdf: "../pdf/college/5e/DM/5E-P9R31.pdf"
-    },
-    "5E-B4T86": {
-        titre: "Mathieu BAURAIN",
-        pdf: "../pdf/college/5e/DM/5E-B4T86.pdf"
-    },
-    "5E-X2N57": {
-        titre: "Nourhen BEN ROMDHANE",
-        pdf: "../pdf/college/5e/DM/5E-X2N57.pdf"
-    },
-    "5E-D8F23": {
-        titre: "BOUCHAHBOUN Ariléss",
-        pdf: "../pdf/college/5e/DM/5E-D8F23.pdf"
-    },
-    "5E-H6W91": {
-        titre: "CHERCHOUR Amir",
-        pdf: "../pdf/college/5e/DM/5E-H6W91.pdf"
-    },
-    "5E-Q3L48": {
-        titre: "CORDIEZ Manon",
-        pdf: "../pdf/college/5e/DM/5E-Q3L48.pdf"
-    },
-    "5E-M5C72": {
-        titre: "DAHMANI Ryad",
-        pdf: "../pdf/college/5e/DM/5E-M5C72.pdf"
-    },
-    "5E-V9J14": {
-        titre: "DE BACKER Matheis",
-        pdf: "../pdf/college/5e/DM/5E-V9J14.pdf"
-    },
-    "5E-A7G63": {
-        titre: "DECANT Méline",
-        pdf: "../pdf/college/5e/DM/5E-A7G63.pdf"
-    },
-    "5E-R2Y85": {
-        titre: "DERICQUE Louna",
-        pdf: "../pdf/college/5e/DM/5E-R2Y85.pdf"
-    },
-    "5E-T4B19": {
-        titre: "DESREUX Marley",
-        pdf: "../pdf/college/5e/DM/5E-T4B19.pdf"
-    },
-    "5E-N8K36": {
-        titre: "ENNEBATI Enzo",
-        pdf: "../pdf/college/5e/DM/5E-N8K36.pdf"
-    },
-    "5E-F3P67": {
-        titre: "KHAMALLAH Dounia",
-        pdf: "../pdf/college/5e/DM/5E-F3P67.pdf"
-    },
-    "5E-W6D28": {
-        titre: "LAWICKI Thélio",
-        pdf: "../pdf/college/5e/DM/5E-W6D28.pdf"
-    },
-    "5E-C9X41": {
-        titre: "LECONTE Ilyana",
-        pdf: "../pdf/college/5e/DM/5E-C9X41.pdf"
-    },
-    "5E-J5H73": {
-        titre: "LOUDINI Djenna",
-        pdf: "../pdf/college/5e/DM/5E-J5H73.pdf"
-    },
-    "5E-L2V94": {
-        titre: "MADJI Amina",
-        pdf: "../pdf/college/5e/DM/5E-L2V94.pdf"
-    },
-    "5E-G7Q15": {
-        titre: "MUSELET JENAU Raphaël",
-        pdf: "../pdf/college/5e/DM/5E-G7Q15.pdf"
-    },
-    "5E-Y4M82": {
-        titre: "ROLLAND DAUDRUY Tom",
-        pdf: "../pdf/college/5e/DM/5E-Y4M82.pdf"
-    },
-    "5E-Z6R37": {
-        titre: "SMAGGHE FLAMENT Celena",
-        pdf: "../pdf/college/5e/DM/5E-Z6R37.pdf"
-    },
-    "5E-E1T59": {
-        titre: "TERRAB Laïla",
-        pdf: "../pdf/college/5e/DM/5E-E1T59.pdf"
-    },
-    "5E-U8A26": {
-        titre: "VIGNOT Raphaël",
-        pdf: "../pdf/college/5e/DM/5E-U8A26.pdf"
-    },
-    "5E-S3N64": {
-        titre: "WATTEZ Zélie",
-        pdf: "../pdf/college/5e/DM/5E-S3N64.pdf"
-    },
-    "5E-B7L52": {
-        titre: "AYAICHIA Aïssa",
-        pdf: "../pdf/college/5e/DM/5E-B7L52.pdf"
-    },
-    "5E-H3X86": {
-        titre: "AYAICHIA Ayoub",
-        pdf: "../pdf/college/5e/DM/5E-H3X86.pdf"
-    },
-    "5E-P6D21": {
-        titre: "CARON Constantin",
-        pdf: "../pdf/college/5e/DM/5E-P6D21.pdf"
-    },
-    "5E-W9K43": {
-        titre: "CORNARD Gaspard",
-        pdf: "../pdf/college/5e/DM/5E-W9K43.pdf"
-    },
-    "5E-C4R78": {
-        titre: "DE PRYCK Ruben",
-        pdf: "../pdf/college/5e/DM/5E-C4R78.pdf"
-    },
-    "5E-M2F95": {
-        titre: "DENRY Paul",
-        pdf: "../pdf/college/5e/DM/5E-M2F95.pdf"
-    },
-    "5E-Y8T16": {
-        titre: "DESCARPENTRIES Marvin",
-        pdf: "../pdf/college/5e/DM/5E-Y8T16.pdf"
-    },
-    "5E-G5N34": {
-        titre: "EESO Maryna",
-        pdf: "../pdf/college/5e/DM/5E-G5N34.pdf"
-    },
-    "5E-Q7A62": {
-        titre: "ER RAI Anna",
-        pdf: "../pdf/college/5e/DM/5E-Q7A62.pdf"
-    },
-    "5E-D3V89": {
-        titre: "HSSIKOUR Anyssa",
-        pdf: "../pdf/college/5e/DM/5E-D3V89.pdf"
-    },
-    "5E-X6J25": {
-        titre: "JOURDAIN Nathan",
-        pdf: "../pdf/college/5e/DM/5E-X6J25.pdf"
-    },
-    "5E-R9C47": {
-        titre: "KHELIL Wissam Sabrina",
-        pdf: "../pdf/college/5e/DM/5E-R9C47.pdf"
-    },
-    "5E-K4W71": {
-        titre: "LEBRUN Anaïs",
-        pdf: "../pdf/college/5e/DM/5E-K4W71.pdf"
-    },
-    "5E-F8M32": {
-        titre: "LOWYCK Louis",
-        pdf: "../pdf/college/5e/DM/5E-F8M32.pdf"
-    },
-    "5E-T2P64": {
-        titre: "MALAPELLE Clémence",
-        pdf: "../pdf/college/5e/DM/5E-T2P64.pdf"
-    },
-    "5E-N5Y18": {
-        titre: "MERLIOT Bastien",
-        pdf: "../pdf/college/5e/DM/5E-N5Y18.pdf"
-    },
-    "5E-A3H97": {
-        titre: "PHILIPPE Mackenzie",
-        pdf: "../pdf/college/5e/DM/5E-A3H97.pdf"
-    },
-    "5E-V7B46": {
-        titre: "PINHEIRO Evan",
-        pdf: "../pdf/college/5e/DM/5E-V7B46.pdf"
-    },
-    "5E-J9Q23": {
-        titre: "PINTIAUX Rubén",
-        pdf: "../pdf/college/5e/DM/5E-J9Q23.pdf"
-    },
-    "5E-E6L51": {
-        titre: "ROLAND Elias",
-        pdf: "../pdf/college/5e/DM/5E-E6L51.pdf"
-    },
-    "5E-U4D83": {
-        titre: "SIMARRO Lou",
-        pdf: "../pdf/college/5e/DM/5E-U4D83.pdf"
-    },
-    "5E-Z2G69": {
-        titre: "SZULKOWSKI Kaylann",
-        pdf: "../pdf/college/5e/DM/5E-Z2G69.pdf"
-    },
-    "5E-S8X35": {
-        titre: "VANDENHEKKE Alexandre",
-        pdf: "../pdf/college/5e/DM/5E-S8X35.pdf"
-    },
-    "5E-L5R12": {
-        titre: "VERCRUYSSE-TAHRI Maïssane",
-        pdf: "../pdf/college/5e/DM/5E-L5R12.pdf"
-    },
-    "5E-P3K74": {
-        titre: "VERROUST- - FIRMIN Samuel",
-        pdf: "../pdf/college/5e/DM/5E-P3K74.pdf"
-    },
-    "5E-D7M48": {
-        titre: "BACIK Marceau",
-        pdf: "../pdf/college/5e/DM/5E-D7M48.pdf"
-    },
-    "5E-X4B91": {
-        titre: "BALAZS DEBUCQUOY Léon",
-        pdf: "../pdf/college/5e/DM/5E-X4B91.pdf"
-    },
-    "5E-G2T65": {
-        titre: "DAEMS Julie",
-        pdf: "../pdf/college/5e/DM/5E-G2T65.pdf"
-    },
-    "5E-N9V37": {
-        titre: "DECOURTRAY Adrien",
-        pdf: "../pdf/college/5e/DM/5E-N9V37.pdf"
-    },
-    "5E-C6P82": {
-        titre: "DECRUYENAERE Zoé",
-        pdf: "../pdf/college/5e/DM/5E-C6P82.pdf"
-    },
-    "5E-R5H24": {
-        titre: "DELAHOUTRE Timothé",
-        pdf: "../pdf/college/5e/DM/5E-R5H24.pdf"
-    },
-    "5E-W3A76": {
-        titre: "DEMEESTER Raphael",
-        pdf: "../pdf/college/5e/DM/5E-W3A76.pdf"
-    },
-    "5E-K8Y19": {
-        titre: "DHALLUIN Maxime",
-        pdf: "../pdf/college/5e/DM/5E-K8Y19.pdf"
-    },
-    "5E-F4J53": {
-        titre: "GODERIS Alessio",
-        pdf: "../pdf/college/5e/DM/5E-F4J53.pdf"
-    },
-    "5E-T7L86": {
-        titre: "GRISLIN Margaux",
-        pdf: "../pdf/college/5e/DM/5E-T7L86.pdf"
-    },
-    "5E-B2Q41": {
-        titre: "HAMMIA Mohammed Toufik",
-        pdf: "../pdf/college/5e/DM/5E-B2Q41.pdf"
-    },
-    "5E-M9D68": {
-        titre: "HASNI Sana",
-        pdf: "../pdf/college/5e/DM/5E-M9D68.pdf"
-    },
-    "5E-Y3C15": {
-        titre: "IEZZI Naëlle",
-        pdf: "../pdf/college/5e/DM/5E-Y3C15.pdf"
-    },
-    "5E-H8R72": {
-        titre: "LENGLET-BOLLENGIER Maëlle",
-        pdf: "../pdf/college/5e/DM/5E-H8R72.pdf"
-    },
-    "5E-V5N39": {
-        titre: "MBEMBA Emmanuella",
-        pdf: "../pdf/college/5e/DM/5E-V5N39.pdf"
-    },
-    "5E-A4X67": {
-        titre: "MOCNY Mahé",
-        pdf: "../pdf/college/5e/DM/5E-A4X67.pdf"
-    },
-    "5E-Q6F28": {
-        titre: "MOREIRA Leonie",
-        pdf: "../pdf/college/5e/DM/5E-Q6F28.pdf"
-    },
-    "5E-J2W94": {
-        titre: "PUYPE Juliette",
-        pdf: "../pdf/college/5e/DM/5E-J2W94.pdf"
-    },
-    "5E-E5K83": {
-        titre: "THIBAUT Ellie",
-        pdf: "../pdf/college/5e/DM/5E-E5K83.pdf"
-    },
-    "5E-U3G56": {
-        titre: "THROCKMORTON Joséphine",
-        pdf: "../pdf/college/5e/DM/5E-U3G56.pdf"
-    },
-    "5E-S9M27": {
-        titre: "VILLAIN Samuel",
-        pdf: "../pdf/college/5e/DM/5E-S9M27.pdf"
-    },
-    "5E-L6T42": {
-        titre: "VION Martin",
-        pdf: "../pdf/college/5e/DM/5E-L6T42.pdf"
-    },
-    "5E-P4V89": {
-        titre: "ZIOUCHE Nelia",
-        pdf: "../pdf/college/5e/DM/5E-P4V89.pdf"
-    },
-    "5E-0001": {
-        titre: "Mon Devoir Maison",
-        pdf: "../pdf/college/5e/DM/5E-0001.pdf"
-    },
+    "5E-K7M42": { titre: "Alessio AQUILANO", pdf: "../pdf/college/5e/DM/5E-K7M42.pdf", competences: ["calculer n°1", "communiquer n°2"] },
+    "5E-P9R31": { titre: "Julie BARANIECKI", pdf: "../pdf/college/5e/DM/5E-P9R31.pdf", competences: ["calculer n°1", "communiquer n°2"] },
+    "5E-B4T86": { titre: "Mathieu BAURAIN", pdf: "../pdf/college/5e/DM/5E-B4T86.pdf", competences: ["calculer n°1", "communiquer n°2"] },
+    "5E-X2N57": { titre: "Nourhen BEN ROMDHANE", pdf: "../pdf/college/5e/DM/5E-X2N57.pdf", competences: ["calculer n°1", "communiquer n°2"] },
+    "5E-D8F23": { titre: "BOUCHAHBOUN Ariléss", pdf: "../pdf/college/5e/DM/5E-D8F23.pdf", competences: ["calculer n°1", "communiquer n°2"] },
+    "5E-H6W91": { titre: "CHERCHOUR Amir", pdf: "../pdf/college/5e/DM/5E-H6W91.pdf", competences: ["calculer n°1", "communiquer n°2"] },
+    "5E-Q3L48": { titre: "CORDIEZ Manon", pdf: "../pdf/college/5e/DM/5E-Q3L48.pdf", competences: ["calculer n°1", "communiquer n°2"] },
+    "5E-M5C72": { titre: "DAHMANI Ryad", pdf: "../pdf/college/5e/DM/5E-M5C72.pdf", competences: ["calculer n°1", "communiquer n°2"] },
+    "5E-V9J14": { titre: "DE BACKER Matheis", pdf: "../pdf/college/5e/DM/5E-V9J14.pdf", competences: ["calculer n°1", "communiquer n°2"] },
+    "5E-A7G63": { titre: "DECANT Méline", pdf: "../pdf/college/5e/DM/5E-A7G63.pdf", competences: ["calculer n°1", "communiquer n°2"] },
+    "5E-R2Y85": { titre: "DERICQUE Louna", pdf: "../pdf/college/5e/DM/5E-R2Y85.pdf", competences: ["calculer n°1", "communiquer n°2"] },
+    "5E-T4B19": { titre: "DESREUX Marley", pdf: "../pdf/college/5e/DM/5E-T4B19.pdf", competences: ["calculer n°1", "communiquer n°2"] },
+    "5E-N8K36": { titre: "ENNEBATI Enzo", pdf: "../pdf/college/5e/DM/5E-N8K36.pdf", competences: ["calculer n°1", "communiquer n°2"] },
+    "5E-F3P67": { titre: "KHAMALLAH Dounia", pdf: "../pdf/college/5e/DM/5E-F3P67.pdf", competences: ["calculer n°1", "communiquer n°2"] },
+    "5E-W6D28": { titre: "LAWICKI Thélio", pdf: "../pdf/college/5e/DM/5E-W6D28.pdf", competences: ["calculer n°1", "communiquer n°2"] },
+    "5E-C9X41": { titre: "LECONTE Ilyana", pdf: "../pdf/college/5e/DM/5E-C9X41.pdf", competences: ["calculer n°1", "communiquer n°2"] },
+    "5E-J5H73": { titre: "LOUDINI Djenna", pdf: "../pdf/college/5e/DM/5E-J5H73.pdf", competences: ["calculer n°1", "communiquer n°2"] },
+    "5E-L2V94": { titre: "MADJI Amina", pdf: "../pdf/college/5e/DM/5E-L2V94.pdf", competences: ["calculer n°1", "communiquer n°2"] },
+    "5E-G7Q15": { titre: "MUSELET JENAU Raphaël", pdf: "../pdf/college/5e/DM/5E-G7Q15.pdf", competences: ["calculer n°1", "communiquer n°2"] },
+    "5E-Y4M82": { titre: "ROLLAND DAUDRUY Tom", pdf: "../pdf/college/5e/DM/5E-Y4M82.pdf", competences: ["calculer n°1", "communiquer n°2"] },
+    "5E-Z6R37": { titre: "SMAGGHE FLAMENT Celena", pdf: "../pdf/college/5e/DM/5E-Z6R37.pdf", competences: ["calculer n°1", "communiquer n°2"] },
+    "5E-E1T59": { titre: "TERRAB Laïla", pdf: "../pdf/college/5e/DM/5E-E1T59.pdf", competences: ["calculer n°1", "communiquer n°2"] },
+    "5E-U8A26": { titre: "VIGNOT Raphaël", pdf: "../pdf/college/5e/DM/5E-U8A26.pdf", competences: ["calculer n°1", "communiquer n°2"] },
+    "5E-S3N64": { titre: "WATTEZ Zélie", pdf: "../pdf/college/5e/DM/5E-S3N64.pdf", competences: ["calculer n°1", "communiquer n°2"] },
+    "5E-B7L52": { titre: "AYAICHIA Aïssa", pdf: "../pdf/college/5e/DM/5E-B7L52.pdf", competences: ["calculer n°1", "communiquer n°2"] },
+    "5E-H3X86": { titre: "AYAICHIA Ayoub", pdf: "../pdf/college/5e/DM/5E-H3X86.pdf", competences: ["calculer n°1", "communiquer n°2"] },
+    "5E-P6D21": { titre: "CARON Constantin", pdf: "../pdf/college/5e/DM/5E-P6D21.pdf", competences: ["calculer n°1", "communiquer n°2"] },
+    "5E-W9K43": { titre: "CORNARD Gaspard", pdf: "../pdf/college/5e/DM/5E-W9K43.pdf", competences: ["calculer n°1", "communiquer n°2"] },
+    "5E-C4R78": { titre: "DE PRYCK Ruben", pdf: "../pdf/college/5e/DM/5E-C4R78.pdf", competences: ["calculer n°1", "communiquer n°2"] },
+    "5E-M2F95": { titre: "DENRY Paul", pdf: "../pdf/college/5e/DM/5E-M2F95.pdf", competences: ["calculer n°1", "communiquer n°2"] },
+    "5E-Y8T16": { titre: "DESCARPENTRIES Marvin", pdf: "../pdf/college/5e/DM/5E-Y8T16.pdf", competences: ["calculer n°1", "communiquer n°2"] },
+    "5E-G5N34": { titre: "EESO Maryna", pdf: "../pdf/college/5e/DM/5E-G5N34.pdf", competences: ["calculer n°1", "communiquer n°2"] },
+    "5E-Q7A62": { titre: "ER RAI Anna", pdf: "../pdf/college/5e/DM/5E-Q7A62.pdf", competences: ["calculer n°1", "communiquer n°2"] },
+    "5E-D3V89": { titre: "HSSIKOUR Anyssa", pdf: "../pdf/college/5e/DM/5E-D3V89.pdf", competences: ["calculer n°1", "communiquer n°2"] },
+    "5E-X6J25": { titre: "JOURDAIN Nathan", pdf: "../pdf/college/5e/DM/5E-X6J25.pdf", competences: ["calculer n°1", "communiquer n°2"] },
+    "5E-R9C47": { titre: "KHELIL Wissam Sabrina", pdf: "../pdf/college/5e/DM/5E-R9C47.pdf", competences: ["calculer n°1", "communiquer n°2"] },
+    "5E-K4W71": { titre: "LEBRUN Anaïs", pdf: "../pdf/college/5e/DM/5E-K4W71.pdf", competences: ["calculer n°1", "communiquer n°2"] },
+    "5E-F8M32": { titre: "LOWYCK Louis", pdf: "../pdf/college/5e/DM/5E-F8M32.pdf", competences: ["calculer n°1", "communiquer n°2"] },
+    "5E-T2P64": { titre: "MALAPELLE Clémence", pdf: "../pdf/college/5e/DM/5E-T2P64.pdf", competences: ["calculer n°1", "communiquer n°2"] },
+    "5E-N5Y18": { titre: "MERLIOT Bastien", pdf: "../pdf/college/5e/DM/5E-N5Y18.pdf", competences: ["calculer n°1", "communiquer n°2"] },
+    "5E-A3H97": { titre: "PHILIPPE Mackenzie", pdf: "../pdf/college/5e/DM/5E-A3H97.pdf", competences: ["calculer n°1", "communiquer n°2"] },
+    "5E-V7B46": { titre: "PINHEIRO Evan", pdf: "../pdf/college/5e/DM/5E-V7B46.pdf", competences: ["calculer n°1", "communiquer n°2"] },
+    "5E-J9Q23": { titre: "PINTIAUX Rubén", pdf: "../pdf/college/5e/DM/5E-J9Q23.pdf", competences: ["calculer n°1", "communiquer n°2"] },
+    "5E-E6L51": { titre: "ROLAND Elias", pdf: "../pdf/college/5e/DM/5E-E6L51.pdf", competences: ["calculer n°1", "communiquer n°2"] },
+    "5E-U4D83": { titre: "SIMARRO Lou", pdf: "../pdf/college/5e/DM/5E-U4D83.pdf", competences: ["calculer n°1", "communiquer n°2"] },
+    "5E-Z2G69": { titre: "SZULKOWSKI Kaylann", pdf: "../pdf/college/5e/DM/5E-Z2G69.pdf", competences: ["calculer n°1", "communiquer n°2"] },
+    "5E-S8X35": { titre: "VANDENHEKKE Alexandre", pdf: "../pdf/college/5e/DM/5E-S8X35.pdf", competences: ["calculer n°1", "communiquer n°2"] },
+    "5E-L5R12": { titre: "VERCRUYSSE-TAHRI Maïssane", pdf: "../pdf/college/5e/DM/5E-L5R12.pdf", competences: ["calculer n°1", "communiquer n°2"] },
+    "5E-P3K74": { titre: "VERROUST- - FIRMIN Samuel", pdf: "../pdf/college/5e/DM/5E-P3K74.pdf", competences: ["calculer n°1", "communiquer n°2"] },
+    "5E-D7M48": { titre: "BACIK Marceau", pdf: "../pdf/college/5e/DM/5E-D7M48.pdf", competences: ["calculer n°1", "communiquer n°2"] },
+    "5E-X4B91": { titre: "BALAZS DEBUCQUOY Léon", pdf: "../pdf/college/5e/DM/5E-X4B91.pdf", competences: ["calculer n°1", "communiquer n°2"] },
+    "5E-G2T65": { titre: "DAEMS Julie", pdf: "../pdf/college/5e/DM/5E-G2T65.pdf", competences: ["calculer n°1", "communiquer n°2"] },
+    "5E-N9V37": { titre: "DECOURTRAY Adrien", pdf: "../pdf/college/5e/DM/5E-N9V37.pdf", competences: ["calculer n°1", "communiquer n°2"] },
+    "5E-C6P82": { titre: "DECRUYENAERE Zoé", pdf: "../pdf/college/5e/DM/5E-C6P82.pdf", competences: ["calculer n°1", "communiquer n°2"] },
+    "5E-R5H24": { titre: "DELAHOUTRE Timothé", pdf: "../pdf/college/5e/DM/5E-R5H24.pdf", competences: ["calculer n°1", "communiquer n°2"] },
+    "5E-W3A76": { titre: "DEMEESTER Raphael", pdf: "../pdf/college/5e/DM/5E-W3A76.pdf", competences: ["calculer n°1", "communiquer n°2"] },
+    "5E-K8Y19": { titre: "DHALLUIN Maxime", pdf: "../pdf/college/5e/DM/5E-K8Y19.pdf", competences: ["calculer n°1", "communiquer n°2"] },
+    "5E-F4J53": { titre: "GODERIS Alessio", pdf: "../pdf/college/5e/DM/5E-F4J53.pdf", competences: ["calculer n°1", "communiquer n°2"] },
+    "5E-T7L86": { titre: "GRISLIN Margaux", pdf: "../pdf/college/5e/DM/5E-T7L86.pdf", competences: ["calculer n°1", "communiquer n°2"] },
+    "5E-B2Q41": { titre: "HAMMIA Mohammed Toufik", pdf: "../pdf/college/5e/DM/5E-B2Q41.pdf", competences: ["calculer n°1", "communiquer n°2"] },
+    "5E-M9D68": { titre: "HASNI Sana", pdf: "../pdf/college/5e/DM/5E-M9D68.pdf", competences: ["calculer n°1", "communiquer n°2"] },
+    "5E-Y3C15": { titre: "IEZZI Naëlle", pdf: "../pdf/college/5e/DM/5E-Y3C15.pdf", competences: ["calculer n°1", "communiquer n°2"] },
+    "5E-H8R72": { titre: "LENGLET-BOLLENGIER Maëlle", pdf: "../pdf/college/5e/DM/5E-H8R72.pdf", competences: ["calculer n°1", "communiquer n°2"] },
+    "5E-V5N39": { titre: "MBEMBA Emmanuella", pdf: "../pdf/college/5e/DM/5E-V5N39.pdf", competences: ["calculer n°1", "communiquer n°2"] },
+    "5E-A4X67": { titre: "MOCNY Mahé", pdf: "../pdf/college/5e/DM/5E-A4X67.pdf", competences: ["calculer n°1", "communiquer n°2"] },
+    "5E-Q6F28": { titre: "MOREIRA Leonie", pdf: "../pdf/college/5e/DM/5E-Q6F28.pdf", competences: ["calculer n°1", "communiquer n°2"] },
+    "5E-J2W94": { titre: "PUYPE Juliette", pdf: "../pdf/college/5e/DM/5E-J2W94.pdf", competences: ["calculer n°1", "communiquer n°2"] },
+    "5E-E5K83": { titre: "THIBAUT Ellie", pdf: "../pdf/college/5e/DM/5E-E5K83.pdf", competences: ["calculer n°1", "communiquer n°2"] },
+    "5E-U3G56": { titre: "THROCKMORTON Joséphine", pdf: "../pdf/college/5e/DM/5E-U3G56.pdf", competences: ["calculer n°1", "communiquer n°2"] },
+    "5E-S9M27": { titre: "VILLAIN Samuel", pdf: "../pdf/college/5e/DM/5E-S9M27.pdf", competences: ["calculer n°1", "communiquer n°2"] },
+    "5E-L6T42": { titre: "VION Martin", pdf: "../pdf/college/5e/DM/5E-L6T42.pdf", competences: ["calculer n°1", "communiquer n°2"] },
+    "5E-P4V89": { titre: "ZIOUCHE Nelia", pdf: "../pdf/college/5e/DM/5E-P4V89.pdf", competences: ["calculer n°1", "communiquer n°2"] },
+    "5E-0001": { titre: "Mon Devoir Maison", pdf: "../pdf/college/5e/DM/5E-0001.pdf", competences: ["calculer n°1", "communiquer n°2"] }
 };
 
 let conseilsActuels = null;
@@ -1055,6 +402,7 @@ let conseilsActuels = null;
 const formulaire = document.getElementById("formulaire-conseils");
 const champCode = document.getElementById("code-eleve");
 const message = document.getElementById("message-conseils");
+const zoneCompetences = document.getElementById("competences-conseils");
 const boutonPDF = document.getElementById("telecharger-pdf");
 
 formulaire.addEventListener("submit", function (event) {
@@ -1065,24 +413,40 @@ formulaire.addEventListener("submit", function (event) {
 
     if (!conseilsActuels) {
         message.textContent = "Code inconnu. Vérifie ton code et réessaie.";
+        zoneCompetences.innerHTML = "";
         boutonPDF.hidden = true;
         return;
     }
 
     message.textContent = "Voici ton DM : " + conseilsActuels.titre;
+
+    const listeCompetences = Array.isArray(conseilsActuels.competences)
+        ? conseilsActuels.competences
+        : [];
+
+    if (listeCompetences.length > 0) {
+        const intro = document.createElement("p");
+        intro.textContent = "Tu travailleras sur les compétences :";
+
+        const ul = document.createElement("ul");
+        listeCompetences.forEach(function (comp) {
+            const li = document.createElement("li");
+            li.textContent = comp;
+            ul.appendChild(li);
+        });
+
+        zoneCompetences.replaceChildren(intro, ul);
+    } else {
+        zoneCompetences.innerHTML = "";
+    }
+
     boutonPDF.hidden = false;
 });
 
 boutonPDF.addEventListener("click", function () {
     if (!conseilsActuels || !conseilsActuels.pdf) return;
-    
-    window.open(conseilsActuels.pdf, "_blank");
+    window.open(conseilsActuels.pdf, "_blank", "noopener,noreferrer");
 });
 </script>
 </body>
-
-
-</body>
-
 </html>
-```
